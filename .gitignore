@@ -5,3 +5,4 @@ data/*.json
 logs/
 *.log
 config/credentials.json
+config/bigquery-key.json
