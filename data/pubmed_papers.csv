@@ -1,0 +1,1148 @@
+pmid,ticker,nct_id,drug_name,search_query,title,abstract,authors,journal,pub_date,pub_year,is_high_impact,study_type,is_clinical_trial,is_rct,days_since_pub,is_recent,scan_date
+40056080,RVMD,NCT06445062,,NCT06445062,"Discovery of Daraxonrasib (RMC-6236), a Potent and Orally Bioavailable RAS(ON) Multi-selective, Noncovalent Tri-complex Inhibitor for the Treatment of Patients with Multiple RAS-Addicted Cancers.","1. J Med Chem. 2025 Mar 27;68(6):6064-6083. doi: 10.1021/acs.jmedchem.4c02314.
+Epub  2025 Mar 8.
+
+Discovery of Daraxonrasib (RMC-6236), a Potent and Orally Bioavailable RAS(ON) 
+Multi-selective, Noncovalent Tri-complex Inhibitor for the Treatment of Patients 
+with Multiple RAS-Addicted Cancers.
+
+Cregg J(1), Edwards AV(1), Chang S(1), Lee BJ(1), Knox JE(1), Tomlinson ACA(1), 
+Marquez A(1), Liu Y(1), Freilich R(1), Aay N(1), Wang Y(1), Jiang L(1), Jiang 
+J(1), Wang Z(1), Flagella M(1), Wildes D(1), Smith JAM(1), Singh M(1), Wang 
+Z(1), Gill AL(1), Koltun ES(1).
+
+Author information:
+(1)Revolution Medicines, Inc., Redwood City, California 94063, United States.
+
+Oncogenic RAS mutations are among the most common in human cancers. To target 
+the active, GTP-bound state of RAS(ON) directly, we employed an innovative 
+tri-complex inhibitor (TCI) modality. Formation of a complex with an 
+intracellular chaperone protein CypA, an inhibitor, and a target protein RAS 
+blocks effector binding, inhibiting downstream RAS signaling and tumor cell 
+proliferation. Herein, we describe the structure-guided SAR journey that led to 
+the discovery of daraxonrasib (RMC-6236), a noncovalent, potent tri-complex 
+inhibitor of multiple RAS mutant and wild-type (WT) variants. This orally 
+bioavailable bRo5 macrocyclic molecule occupies a unique composite binding 
+pocket comprising CypA and SWI/SWII regions of RAS(ON). To achieve 
+broad-spectrum RAS isoform activity, we deployed an SAR campaign that focused on 
+interactions with residues conserved between mutants and WT RAS isoforms. 
+Concurrent optimization of potency and drug-like properties led to the discovery 
+of daraxonrasib (RMC-6236), currently in clinical evaluation in RAS mutant 
+advanced solid tumors (NCT05379985; NCT06040541; NCT06162221; NCT06445062; 
+NCT06128551).
+
+DOI: 10.1021/acs.jmedchem.4c02314
+PMID: 40056080 [Indexed for MEDLINE]","Cregg J, Edwards AV, Chang S, Lee BJ, Knox JE",J Med Chem,2025 Mar 27,2025,False,OTHER,False,False,501,False,2026-05-17
+31199326,GILD,NCT02842086,,NCT02842086,An Electronic Pre-Exposure Prophylaxis Initiation and Maintenance Home Care System for Nonurban Young Men Who Have Sex With Men: Protocol for a Randomized Controlled Trial.,,"Siegler AJ, Brock JB, Hurt CB, Ahlschlager L, Dominguez K",JMIR Res Protoc,2019 Jun 10,2019,False,OTHER,True,True,2693,False,2026-05-17
+38312459,GILD,NCT02842086,,NCT02842086,Gender Affirming Hormones Do Not Affect the Exposure and Efficacy of F/TDF or F/TAF for HIV Preexposure Prophylaxis: A Subgroup Analysis from the DISCOVER Trial.,,"Cespedes MS, Das M, Yager J, Prins M, Krznaric I",Transgend Health,2024 Feb,2024,False,OTHER,False,False,867,False,2026-05-17
+34021709,GILD,NCT02842086,,NCT02842086,"Using the adherence-efficacy relationship of emtricitabine and tenofovir disoproxil fumarate to calculate background hiv incidence: a secondary analysis of a randomized, controlled trial.",,"Glidden DV, Das M, Dunn DT, Ebrahimi R, Zhao Y",J Int AIDS Soc,2021 May,2021,False,OTHER,True,True,1962,False,2026-05-17
+34197772,GILD,NCT02842086,,NCT02842086,"Long-term safety and efficacy of emtricitabine and tenofovir alafenamide vs emtricitabine and tenofovir disoproxil fumarate for HIV-1 pre-exposure prophylaxis: week 96 results from a randomised, double-blind, placebo-controlled, phase 3 trial.",,"Ogbuagu O, Ruane PJ, Podzamczer D, Salazar LC, Henry K",Lancet HIV,2021 Jul,2021,False,PHASE3,True,True,1962,False,2026-05-17
+37969014,GILD,NCT02842086,,NCT02842086,HIV Prevention Among Men Who Have Sex With Men: Tenofovir Alafenamide Combination Preexposure Prophylaxis Versus Placebo.,,"Zivich PN, Cole SR, Edwards JK, Glidden DV, Das M",J Infect Dis,2024 Apr 12,2024,False,OTHER,False,False,867,False,2026-05-17
+39008999,GILD,NCT02842086,,NCT02842086,"HIV-1 infection kinetics, drug resistance, and long-term safety of pre-exposure prophylaxis with emtricitabine plus tenofovir alafenamide (DISCOVER): week 144 open-label extension of a randomised, controlled, phase 3 trial.",,"Wohl DA, Spinner CD, Flamm J, Hare CB, Doblecki-Lewis S",Lancet HIV,2024 Aug,2024,False,PHASE3,True,True,867,False,2026-05-17
+32711800,GILD,NCT02842086,,NCT02842086,"Emtricitabine and tenofovir alafenamide vs emtricitabine and tenofovir disoproxil fumarate for HIV pre-exposure prophylaxis (DISCOVER): primary results from a randomised, double-blind, multicentre, active-controlled, phase 3, non-inferiority trial.",,"Mayer KH, Molina JM, Thompson MA, Anderson PL, Mounzer KC",Lancet,2020 Jul 25,2020,False,PHASE3,True,True,2328,False,2026-05-17
+40394935,AGIO,NCT03692052,,NCT03692052,Long-term efficacy and safety of mitapivat in non-transfusion-dependent α- or β-thalassaemia: An open-label phase 2 study.,"1. Br J Haematol. 2025 Jun;206(6):1764-1773. doi: 10.1111/bjh.20058. Epub 2025
+May  20.
+
+Long-term efficacy and safety of mitapivat in non-transfusion-dependent α- or 
+β-thalassaemia: An open-label phase 2 study.
+
+Kuo KHM(1), Layton DM(2), Lal A(3), Vichinsky EP(3), Dahlin JL(4), Shen S(4), 
+Price GM(4), Gilroy KS(4), Estepp JH(4), Al-Samkari H(5).
+
+Author information:
+(1)Division of Hematology, Department of Medicine, University of Toronto, 
+Toronto, Ontario, Canada.
+(2)Hammersmith Hospital, Imperial College Healthcare NHS Trust, London, UK.
+(3)Division of Hematology, UCSF Benioff Children's Hospital Oakland, Oakland, 
+California, USA.
+(4)Agios Pharmaceuticals, Inc., Cambridge, Massachusetts, USA.
+(5)Division of Hematology Oncology, Massachusetts General Hospital, Harvard 
+Medical School, Boston, Massachusetts, USA.
+
+Non-transfusion-dependent thalassaemia (NTDT) can result in serious 
+complications and comorbidities that can impact patients' quality of life. 
+Mitapivat, a first-in-class, oral, small-molecule allosteric activator of red 
+blood cell pyruvate kinase, is under investigation in adults with thalassaemia. 
+Through its mechanism of action, mitapivat increases adenosine triphosphate, 
+leading to improvements in red blood cell health, ineffective erythropoiesis and 
+haemolysis. An open-label, multicentre, phase 2 study (NCT03692052) is 
+evaluating mitapivat 100 mg twice daily in adults with NTDT. We previously 
+reported a statistically significant haemoglobin response (a ≥1.0 g/dL increase 
+in haemoglobin concentration from baseline at ≥1 assessments between Weeks 4 and 
+12 [inclusive]) during the 24-week core period. Here, we report efficacy and 
+safety results up to Week 156 and to data cut-off date respectively. Of 20 
+patients enrolled, 17 continued in the extension period. Median change from 
+baseline in haemoglobin concentration at Week 156 was 1.2 g/dL. Patients 
+receiving mitapivat demonstrated sustained improvements in haemoglobin 
+concentrations an","Kuo KHM, Layton DM, Lal A, Vichinsky EP, Dahlin JL",Br J Haematol,2025 Jun,2025,False,PHASE2,True,True,501,False,2026-05-17
+35964609,AGIO,NCT03692052,,NCT03692052,"Safety and efficacy of mitapivat, an oral pyruvate kinase activator, in adults with non-transfusion dependent α-thalassaemia or β-thalassaemia: an open-label, multicentre, phase 2 study.",,"Kuo KHM, Layton DM, Lal A, Al-Samkari H, Bhatia J",Lancet,2022 Aug 13,2022,False,PHASE2,True,True,1597,False,2026-05-17
+32589977,KPTI,NCT02227251,,NCT02227251,"Selinexor in patients with relapsed or refractory diffuse large B-cell lymphoma (SADAL): a single-arm, multinational, multicentre, open-label, phase 2 trial.",,"Kalakonda N, Maerevoet M, Cavallo F, Follows G, Goy A",Lancet Haematol,2020 Jul,2020,False,PHASE2,True,True,2328,False,2026-05-17
+34271963,KPTI,NCT02227251,,NCT02227251,Survival among patients with relapsed/refractory diffuse large B cell lymphoma treated with single-agent selinexor in the SADAL study.,,"Maerevoet M, Zijlstra JM, Follows G, Casasnovas RO, Vermaat JSP",J Hematol Oncol,2021 Jul 16,2021,False,OTHER,False,False,1962,False,2026-05-17
+33528286,KPTI,NCT02227251,,NCT02227251,Health-related quality of life and utility outcomes with selinexor in relapsed/refractory diffuse large B-cell lymphoma.,,"Shah J, Shacham S, Kauffman M, Daniele P, Tomaras D",Future Oncol,2021 Apr,2021,False,OTHER,False,False,1962,False,2026-05-17
+28630120,KPTI,NCT02227251,,NCT02227251,Selinexor-induced thrombocytopenia results from inhibition of thrombopoietin signaling in early megakaryopoiesis.,,"Machlus KR, Wu SK, Vijey P, Soussou TS, Liu ZJ",Blood,2017 Aug 31,2017,True,OTHER,False,False,3423,False,2026-05-17
+35078739,KPTI,NCT02227251,,NCT02227251,Effect of Prior Therapy and Disease Refractoriness on the Efficacy and Safety of Oral Selinexor in Patients with Diffuse Large B-cell Lymphoma (DLBCL): A Post-hoc Analysis of the SADAL Study.,,"Schuster M, Zijlstra J, Casasnovas RO, Vermaat JSP, Kalakonda N",Clin Lymphoma Myeloma Leuk,2022 Jul,2022,False,OTHER,False,False,1597,False,2026-05-17
+39547253,RYTM,NCT05774756,,NCT05774756,Hypothalamic obesity: from basic mechanisms to clinical perspectives.,"1. Lancet Diabetes Endocrinol. 2025 Jan;13(1):57-68. doi: 
+10.1016/S2213-8587(24)00283-3. Epub 2024 Nov 12.
+
+Hypothalamic obesity: from basic mechanisms to clinical perspectives.
+
+Argente J(1), Farooqi IS(2), Chowen JA(3), Kühnen P(4), López M(5), Morselli 
+E(6), Gan HW(7), Spoudeas HA(8), Wabitsch M(9), Tena-Sempere M(10).
+
+Author information:
+(1)Department of Endocrinology, Hospital Infantil Universitario Niño Jesús, 
+Instituto de Investigación La Princesa, Madrid, Spain; IMDEA-Food Institute, 
+Madrid, Spain; Department of Pediatrics, Universidad Autónoma de Madrid, Madrid, 
+Spain; CIBER Fisiopatología de la Obesidad y Nutrición, Instituto de Salud 
+Carlos III, Madrid, Spain. Electronic address: jesus.argente@fundacionendo.org.
+(2)Wellcome-MRC Institute of Metabolic Science, University of Cambridge, 
+Cambridge, UK.
+(3)Department of Endocrinology, Hospital Infantil Universitario Niño Jesús, 
+Instituto de Investigación La Princesa, Madrid, Spain; IMDEA-Food Institute, 
+Madrid, Spain; CIBER Fisiopatología de la Obesidad y Nutrición, Instituto de 
+Salud Carlos III, Madrid, Spain.
+(4)Department of Pediatric Endocrinology, Charité-Universitätsmedizin Berlin, 
+Berlin, Germany; German Centre for Child and Adolescent Health, Berlin, Germany.
+(5)CIBER Fisiopatología de la Obesidad y Nutrición, Instituto de Salud Carlos 
+III, Madrid, Spain; Department of Physiology, CiMUS, University of Santiago de 
+Compostela, Santiago de Compostela, Spain.
+(6)Department of Basic Sciences, Faculty of Medicine and Sciences, Universidad 
+San Sebastián, Santiago, Chile.
+(7)UCL Great Ormond Street Institute of Child Health, London, UK; Great Ormond 
+Street Hospital for Children NHS Foundation Trust, London, UK.
+(8)Great Ormond Street Hospital for Children NHS Foundation Trust, London, UK; 
+SUCCESS Charity, London, UK.
+(9)German Centre for Child and Adolescent Health, Berlin, Germany; Division of 
+Pediatric Endocrinology and Diabetes, Department of Pediatrics and Adolescent 
+Medicine, Ulm Univer","Argente J, Farooqi IS, Chowen JA, Kühnen P, López M",Lancet Diabetes Endocrinol,2025 Jan,2025,False,OTHER,False,False,501,False,2026-05-17
+41537382,PTCT,NCT05166161,,NCT05166161,Effect of long-term sepiapterin treatment on dietary phenylalanine tolerance in patients with phenylketonuria: Interim results from the phase 3 APHENITY Extension Study.,"1. Genet Med. 2026 Apr;28(4):101683. doi: 10.1016/j.gim.2026.101683. Epub 2026
+Jan  12.
+
+Effect of long-term sepiapterin treatment on dietary phenylalanine tolerance in 
+patients with phenylketonuria: Interim results from the phase 3 APHENITY 
+Extension Study.
+
+van Spronsen F(1), Peters H(2), Margvelashvili L(3), Agladze D(4), Schwartz 
+IVD(5), Giżewska M(6), Hamazaki T(7), Guilder L(8), MacDonald A(9), Vijay S(10), 
+Inwood A(11), Minami M(12), Fjellbirkeland O(13), Lund A(14), Lah M(15), Thomas 
+JA(16), Longo N(17), Kiykim E(18), Ishige M(19), Burlina A(20), 
+Bélanger-Quintana A(21), Rutsch F(22), Opladen T(23), Mungan H(24), Ezgü F(25), 
+Bratkovic D(26), Chakrapani A(27), Ito T(28), Guimas A(29), Zori R(30), Tchan 
+M(31), Sacharow S(32), Oliveira A(33), Janeiro P(34), Guerra IC(35), Plana 
+JC(36), Yıldız Y(37), Canda E(38), Khan A(39), Vockley J(40), Breilyn MS(41), 
+Manti F(42), Larkin A(43), Hughes C(43), Liu E(43), Gao L(43), Ingalls K(43), 
+Smith N(43), Muntau AC(44).
+
+Author information:
+(1)Division of Metabolic Diseases, Beatrix Children's Hospital, University 
+Medical Center Groningen, University of Groningen, Groningen, The Netherlands. 
+Electronic address: f.j.van.spronsen@umcg.nl.
+(2)Department of Metabolic Medicine, The Royal Children's Hospital, Melbourne, 
+VIC, Australia.
+(3)Pediatric Surgery Center, Tbilisi, Georgia.
+(4)Research Institute of Clinical Medicine, Tbilisi, Georgia; School of 
+Medicine, New Vision University, Tbilisi, Georgia; Pediatric Surgery Center 
+(KidCo), Tbilisi, Georgia.
+(5)Medical Genetics Service, Hospital de Clínicas de Porto Alegre, Porto Alegre, 
+Brazil.
+(6)Department of Pediatrics, Rare Diseases and Metabolic Medicine, Pomeranian 
+Medical University in Szczecin, Szczecin, Poland.
+(7)Department of Pediatrics, Graduate School of Medicine, Osaka Metropolitan 
+University, Osaka, Japan.
+(8)Division of Clinical and Metabolic Genetics, Department of Pediatrics, 
+University of Toronto and The Hospital for Sick Children, Toronto, ON,","van Spronsen F, Peters H, Margvelashvili L, Agladze D, Schwartz IVD",Genet Med,2026 Apr,2026,False,PHASE3,True,True,136,True,2026-05-17
+41697690,TGTX,NCT04130997,,NCT04130997,Five Years of Ublituximab in Multiple Sclerosis: ULTIMATE I and II Open-Label Extension Study.,"1. JAMA Neurol. 2026 Apr 1;83(4):348-358. doi: 10.1001/jamaneurol.2026.0007.
+
+Five Years of Ublituximab in Multiple Sclerosis: ULTIMATE I and II Open-Label 
+Extension Study.
+
+Cree BAC(1), Fox E(2), Hartung HP(3)(4)(5), Alvarez E(6), Qian P(7), Wray S(8), 
+Robertson D(9), Selmaj K(10), Wynn D(11), Mok K(2), Rowland C(2), Bodhinathan 
+K(2), Sportelli P(2), Miskin HP(2), Steinman L(12).
+
+Author information:
+(1)Weill Institute for Neurosciences, Department of Neurology, University of 
+California, San Francisco.
+(2)TG Therapeutics, Morrisville, North Carolina.
+(3)Heinrich Heine University Medical School, Düsseldorf, Germany.
+(4)Brain and Mind Centre, University of Sydney, Sydney New South Wales, 
+Australia.
+(5)Department of Neurology, Palacký University Olomouc, Olomouc, Czech Republic.
+(6)University of Colorado, Aurora.
+(7)Swedish Medical Center, Seattle, Washington.
+(8)Hope Neurology, Knoxville, Tennessee.
+(9)University of South Florida, Tampa.
+(10)Department of Neurology, University of Warmia and Mazury, Olsztyn, and 
+Center of Neurology, Lodz, Poland.
+(11)Consultants in Neurology, Northbrook, Illinois.
+(12)Beckman Center for Molecular Medicine, Stanford University, Stanford, 
+California.
+
+IMPORTANCE: In the 2-year Study to Assess the Efficacy and Safety of Ublituximab 
+in Participants With Relapsing Forms of Multiple Sclerosis (ULTIMATE) I and II 
+randomized clinical studies, disease activity was significantly reduced with 
+ublituximab vs teriflunomide in participants with relapsing multiple sclerosis 
+(RMS).
+OBJECTIVE: To evaluate long-term ublituximab clinical efficacy and safety.
+DESIGN, SETTING, AND PARTICIPANTS: The 2-year, multicenter, randomized, 
+active-controlled, double-blind period (DBP) of the ULTIMATE I and II phase 3 
+studies occurred September 2017 to November 2020. Enrollment in the ongoing 
+ULTIMATE open-label extension (OLE) study began November 2019; data cutoff for 
+this analysis was January 1, 2024.
+INTERVENTION: ULTIMATE OLE participants continu","Cree BAC, Fox E, Hartung HP, Alvarez E, Qian P",JAMA Neurol,2026 Apr 1,2026,False,OTHER,True,False,136,True,2026-05-17
+40938675,TVTX,NCT05003986,,NCT05003986,Treatment Approaches for Alport Syndrome.,"1. J Am Soc Nephrol. 2026 Jan 1;37(1):172-179. doi: 10.1681/ASN.0000000897. Epub 
+2025 Sep 12.
+
+Treatment Approaches for Alport Syndrome.
+
+Rheault MN(1).
+
+Author information:
+(1)Division of Nephrology, Department of Pediatrics, University of Minnesota 
+Medical School, Minneapolis, Minnesota.
+
+Alport syndrome is a progressive, hereditary disorder of basement membranes 
+caused by variants in genes encoding the α 3, α 4, or α 5 chains of type IV 
+collagen ( COL4A3, COL4A4 , and COL4A5 ) leading to glomerulopathy, kidney 
+failure, hearing loss, and eye abnormalities. The absence or dysfunction of the 
+α 3- α 4- α 5 (IV) heterotrimer triggers multiple compensatory and detrimental 
+pathways within all layers of the glomerular filtration barrier. Developing a 
+therapeutic strategy for patients with Alport syndrome depends on understanding 
+these mechanisms of disease progression that are predominant at different times 
+throughout the disease course. These strategies may include reconstitution of 
+the α 3- α 4- α 5 (IV) network in the glomerular basement membrane, reducing 
+biomechanical strain and glomerular hyperfiltration, chaperone therapy, blocking 
+aberrant signaling between the glomerular basement membrane and podocytes, 
+reducing endothelial cell injury, reducing inflammation, and blocking fibrosis 
+pathways.
+
+Copyright © 2025 by the American Society of Nephrology.
+
+DOI: 10.1681/ASN.0000000897
+PMCID: PMC12807154
+PMID: 40938675 [Indexed for MEDLINE]
+
+Conflict of interest statement: Disclosure forms, as provided by each author, 
+are available with the online version of the article at 
+http://links.lww.com/JSN/F447.",Rheault MN,J Am Soc Nephrol,2026 Jan 1,2026,False,OTHER,False,False,136,True,2026-05-17
+41166694,MGNX,NCT06723236,,NCT06723236,"Preclinical Development of MGC028, an ADAM9-Targeted, Glycan-Linked, Exatecan-Based Antibody-Drug Conjugate for the Treatment of Solid Cancers.","1. Mol Cancer Ther. 2026 Apr 2;25(4):517-528. doi: 10.1158/1535-7163.MCT-25-0461.
+
+Preclinical Development of MGC028, an ADAM9-Targeted, Glycan-Linked, 
+Exatecan-Based Antibody-Drug Conjugate for the Treatment of Solid Cancers.
+
+Scribner JA(1), Brown JG(2), Son T(2), Jin L(2), McKenzie C(2), Nam V(2), Bush 
+C(2), Quinonez D(2), Ford D(2), Tamura J(2), Gorlatov S(2), Summers A(2), Hav 
+M(2), Li H(2), Sharma NK(2), Zhang X(2), Diedrich G(2), Butler S(2), Bonvini 
+E(2), Loo D(1).
+
+Author information:
+(1)MacroGenics, Inc., San Mateo, California.
+(2)MacroGenics, Inc., Rockville, Maryland.
+
+ADAM9, a member of the a disintegrin and metalloproteinase (ADAM) family of 
+multifunctional type 1 transmembrane proteins, is an attractive target for 
+cancer treatment owing to its overexpression in multiple tumors and its role in 
+tumorigenesis and cancer progression. A maytansine-based ADAM9-targeting 
+antibody-drug conjugate (ADC), IMGC936, was affected by dose-limiting ocular 
+adverse events, including blurred vision and keratopathy, that were observed 
+both preclinically and in a first-in-human clinical study. Ocular toxicity is a 
+well-known adverse event associated with microtubule inhibitor-based ADC 
+payloads and has been reported for several approved ADCs. Although IMGC936 
+ocular toxicity was dose-limiting and likely constrained its clinical activity, 
+no other prominent safety signals were observed. To date, topoisomerase 
+1-inhibitor ADCs have shown good clinical activity without the dose-limiting 
+ocular toxicities experienced with microtubule inhibitor payloads. Given the 
+attractiveness of ADAM9 for targeted therapy, we sought to develop a 
+topoisomerase 1-inhibitor ADAM9 ADC. Here, we report the preclinical evaluation 
+of MGC028, an ADAM9-targeting ADC that incorporates the cleavable 
+linker-payload, bicyclononyne carbamoyl sulfamide Val-Ala-PABC exatecan 
+(SYNtecan E), site-specifically conjugated at asparagine 297 of the heavy chain 
+through enzymatic glycan remode","Scribner JA, Brown JG, Son T, Jin L, McKenzie C",Mol Cancer Ther,2026 Apr 2,2026,False,OTHER,False,False,136,True,2026-05-17
+41917519,MDGL,NCT04951219,,NCT04951219,"Efficacy of tirzepatide, lanifibranor, and resmetirom in metabolic dysfunction-associated steatotic liver disease: a meta-analysis of high-quality randomized controlled trials.","1. Intern Emerg Med. 2026 Mar 31. doi: 10.1007/s11739-026-04326-w. Online ahead
+of  print.
+
+Efficacy of tirzepatide, lanifibranor, and resmetirom in metabolic 
+dysfunction-associated steatotic liver disease: a meta-analysis of high-quality 
+randomized controlled trials.
+
+Zhao S(1), Tian F(2), Yu L(3), Li Z(4), Hou J(4), Wei Y(4), Cui H(4), Cui S(5), 
+Ma X(6).
+
+Author information:
+(1)Hebei North University, Zhangjiakou, China.
+(2)Department of Medical Oncology and Radiotherapy, Affiliated Hospital of North 
+China University of Science and Technology, Tangshan, China.
+(3)Yongqing Road Community Health Service Center, Licang District, Qingdao, 
+China.
+(4)Kailuan General Hospital, Tangshan, China.
+(5)Fengnan District Hospital, Tangshan, China.
+(6)Department of Hepatobiliary Surgery, Affiliated Hospital of North China 
+University of Science and Technology, Tangshan, China. brighter_ma@163.com.
+
+Metabolic dysfunction-associated steatotic liver disease (MASLD) is a highly 
+prevalent condition and a leading cause of chronic liver disease worldwide. 
+Several pharmacological agents are currently used in its clinical management. 
+This meta-analysis assesses the comparative efficacy and safety profiles of 
+three novel therapeutic agents-tirzepatide (a dual GIP/GLP-1 receptor agonist), 
+lanifibranor (a pan-PPAR agonist), and resmetirom (a thyroid hormone receptor-β 
+agonist)-in patients with MASLD/MASH.We systematically searched PubMed, Scopus, 
+Web of Science, the Cochrane Library, and Embase from inception to December 31, 
+2024. Eligible randomized controlled trials (RCTs) were those that enrolled 
+adults with MASLD/MASH and compared tirzepatide, lanifibranor, or resmetirom 
+with placebo. Non-randomized trials, animal studies, trials using only imaging 
+or biomarkers for diagnosis, studies without a placebo arm, and those including 
+subjects aged < 18 years were excluded. Methodological quality was assessed 
+using the Cochrane Risk of Bias 2.0 tool. Data synthesis was performe","Zhao S, Tian F, Yu L, Li Z, Hou J",Intern Emerg Med,2026 Mar 31,2026,False,META,False,False,136,True,2026-05-17
+37786277,MDGL,NCT04951219,,NCT04951219,Design of the phase 3 MAESTRO clinical program to evaluate resmetirom for the treatment of nonalcoholic steatohepatitis.,,"Harrison SA, Ratziu V, Anstee QM, Noureddin M, Sanyal AJ",Aliment Pharmacol Ther,2024 Jan,2024,False,PHASE3,True,True,867,False,2026-05-17
+35510486,GERN,NCT04576156,,NCT04576156,Imetelstat in intermediate-2 or high-risk myelofibrosis refractory to JAK inhibitor: IMpactMF phase III study design.,,"Mascarenhas J, Harrison CN, Kiladjian JJ, Komrokji RS, Koschmieder S",Future Oncol,2022 Jul,2022,False,PHASE3,True,True,1597,False,2026-05-17
+41448793,AVLN,NCT06329401,,NCT06329401,"Design of the MIST study: a double-blind, randomised, placebo-controlled phase 2b trial of pirfenidone solution for inhalation in patients with progressive pulmonary fibrosis.","1. BMJ Open Respir Res. 2025 Dec 25;12(1):e003059. doi: 
+10.1136/bmjresp-2024-003059.
+
+Design of the MIST study: a double-blind, randomised, placebo-controlled phase 
+2b trial of pirfenidone solution for inhalation in patients with progressive 
+pulmonary fibrosis.
+
+Kolb M(1), Corte TJ(2), Feldman J(3), Nathan SD(4), Reisner C(5), Nair D(6), 
+Woodhead F(6), Lazarus H(6), Conoscenti C(6).
+
+Author information:
+(1)McMaster University and Firestone Institute for Respiratory Health, Hamilton, 
+Ontario, Canada kolbm@mcmaster.ca.
+(2)Royal Prince Alfred Hospital and University of Sydney, Sydney, New South 
+Wales, Australia.
+(3)Summit Health Eastside Clinic, Bend, Oregon, USA.
+(4)Lung Transplant Program, Inova Fairfax Hospital, Falls Church, Virginia, USA.
+(5)DevPro Biopharma, Basking Ridge, New Jersey, USA.
+(6)Avalyn Pharma, Seattle, Washington, USA.
+
+INTRODUCTION: Progressive pulmonary fibrosis (PPF) is a debilitating progression 
+of pulmonary fibrosis in patients with interstitial lung diseases (ILDs) other 
+than idiopathic pulmonary fibrosis (IPF). Oral pirfenidone has been studied in 
+non-IPF ILDs, but in smaller academic studies, it did not achieve a 
+statistically significant change in the primary endpoint. Increased systemic 
+exposure with oral administration may lead to substantial adverse events and 
+limit its utility. Clinical data support inhaled pirfenidone for the treatment 
+of PPF with improved tolerability compared with orally administered pirfenidone.
+METHODS AND ANALYSIS: Approximately 300 patients with PPF will be randomised 
+2:1:2 to one of three treatment arms: AP01 100 mg two times per day, AP01 50 mg 
+two times per day or placebo two times per day by oral inhalation using the 
+investigational eFlow Nebuliser System (PARI Pharma GmbH, Germany). The primary 
+endpoint is the change from baseline in forced vital capacity at week 52. The 
+main secondary endpoints are change in quality of life measurements from 
+baseline to 52 weeks, time to disease progressi","Kolb M, Corte TJ, Feldman J, Nathan SD, Reisner C",BMJ Open Respir Res,2025 Dec 25,2025,False,PHASE2,True,True,501,False,2026-05-17
+41061968,ALMS,NCT05739435,,NCT05739435,"Safety and efficacy of envudeucitinib, a highly selective, oral allosteric TYK2 inhibitor, in patients with moderate-to-severe plaque psoriasis: Results from the 52-week open-label extension period of the phase 2 STRIDE study.","1. J Am Acad Dermatol. 2026 Jan;94(1):187-195. doi: 10.1016/j.jaad.2025.10.005. 
+Epub 2025 Oct 6.
+
+Safety and efficacy of envudeucitinib, a highly selective, oral allosteric TYK2 
+inhibitor, in patients with moderate-to-severe plaque psoriasis: Results from 
+the 52-week open-label extension period of the phase 2 STRIDE study.
+
+Papp KA(1), Jacobs S(2), Sofen H(3), Bukhalo M(4), Muscianisi E(5), Ma G(5), Lau 
+G(5), Bettinger M(5), Rubio RG(5), Hitraya E(6), Blauvelt A(7); Open-Label 
+Extension study team.
+
+Author information:
+(1)Probity Medical Research, Waterloo, Ontario, Canada.
+(2)Unison Internal and Integrative Medicine, Sherman Oaks, California.
+(3)Division of Dermatology, David Geffen UCLA School of Medicine, Los Angeles, 
+California.
+(4)Arlington Dermatology, Rolling Meadows, Illinois.
+(5)Alumis Inc., South San Francisco, California.
+(6)Alumis Inc., South San Francisco, California. Electronic address: 
+ehitraya@alumis.com.
+(7)Blauvelt Consulting, LLC, Annapolis, Maryland.
+
+BACKGROUND: Envudeucitinib (ESK-001), a highly selective, oral tyrosine kinase 2 
+inhibitor, was well-tolerated and effective in patients with plaque psoriasis in 
+the STRIDE study.
+OBJECTIVE: To assess long-term safety and efficacy of envudeucitinib throughout 
+52 weeks in the ongoing phase 2 open-label extension in patients who completed 
+STRIDE.
+METHODS: Patients completing STRIDE were eligible to enroll in the long-term 
+open-label extension study (NCT05739435) and received envudeucitinib 40-mg once 
+or twice daily.
+RESULTS: In the open-label extension which enrolled 165 patients, envudeucitinib 
+was generally well-tolerated, with an overall 3.7% study drug discontinuation 
+rate due to adverse events, as well as no clinically concerning laboratory or 
+electrocardiogram findings. After 52 weeks of treatment with envudeucitinib 
+40-mg twice daily, 78% of patients achieved Psoriasis Area and Severity Index 
+(PASI)-75, 61% achieved PASI-90, 39% achieved PASI-100, and 39% achieved sPGA-0. 
+Mor","Papp KA, Jacobs S, Sofen H, Bukhalo M, Muscianisi E",J Am Acad Dermatol,2026 Jan,2026,False,PHASE2,True,True,136,True,2026-05-17
+38643510,XFOR,NCT03995108,,NCT03995108,"A phase 3 randomized trial of mavorixafor, a CXCR4 antagonist, for WHIM syndrome.",,"Badolato R, Alsina L, Azar A, Bertrand Y, Bolyard AA",Blood,2024 Jul 4,2024,True,PHASE3,True,True,867,False,2026-05-17
+41423415,CHRS,NCT05635643,,NCT05635643,CHS-114: An Afucosylated Anti-CCR8 Monoclonal Antibody that Selectively Depletes Intratumoral Treg Cells and Induces Antitumor Immune Responses.,"1. Mol Cancer Ther. 2026 May 4;25(5):685-700. doi: 10.1158/1535-7163.MCT-25-0367.
+
+CHS-114: An Afucosylated Anti-CCR8 Monoclonal Antibody that Selectively Depletes 
+Intratumoral Treg Cells and Induces Antitumor Immune Responses.
+
+Wang X(#)(1), Kapoor VN(#)(1), Chin DJ(1), Klakamp SL(1), Baruffaldi F(1), Mohan 
+JF(1), Haines R(2), Dulak A(2), Panduro M(2), Ren Y(2), Masia R(2), Hill JA(1), 
+LaVallee TM(1), Rajasekaran N(1).
+
+Author information:
+(1)Coherus Oncology , Redwood City, California.
+(2)Surface Oncology, Boston, Massachusetts.
+(#)Contributed equally
+
+Intratumoral T regulatory cells (Treg) promote an immunosuppressive tumor 
+microenvironment and are frequently associated with a lack of response to 
+immunotherapy. Selective targeting of intratumoral Tregs while sparing broader 
+Tregs and effector T-cell populations is an attractive strategy to enhance 
+antitumor immune responses. C-C motif chemokine receptor 8 (CCR8) is a G 
+protein-coupled receptor that is predominantly upregulated on tumor-resident 
+Tregs in a range of human solid tumors, making it a promising target for their 
+selective depletion. In preclinical studies using mouse tumor models, anti-mouse 
+CCR8 antibody treatment resulted in depletion of CCR8+ intratumoral Tregs, 
+significant antitumor activity, and enhanced survival in combination with 
+anti-PD-1. CHS-114 is a highly selective, afucosylated human anti-CCR8 
+monoclonal antibody that is being developed as a cancer immunotherapy. CHS-114 
+selectively binds human CCR8 and potently kills CCR8 expressing cells by 
+inducing antibody-dependent cellular cytotoxicity and antibody-dependent 
+cellular phagocytosis. Ex vivo studies evaluating human dissociated tumor cells 
+demonstrated the selectivity of CHS-114 in depleting intratumoral Tregs while 
+sparing CCR8-negative Tregs and effector T cells. Treatment of tumor-bearing 
+human CCR8 knock-in (huCCR8KI) mice with CHS-114 resulted in significant tumor 
+growth inhibition (62.6%) accompanied by remode","Wang X, Kapoor VN, Chin DJ, Klakamp SL, Baruffaldi F",Mol Cancer Ther,2026 May 4,2026,False,OTHER,False,False,136,True,2026-05-17
+40932470,PMVP,NCT04585750,,NCT04585750,PYNNACLE phase II clinical trial protocol: rezatapopt (PC14586) monotherapy in advanced or metastatic solid tumors with a TP53 Y220C mutation.,"1. Future Oncol. 2025 Oct;21(24):3159-3166. doi: 10.1080/14796694.2025.2557176. 
+Epub 2025 Sep 11.
+
+PYNNACLE phase II clinical trial protocol: rezatapopt (PC14586) monotherapy in 
+advanced or metastatic solid tumors with a TP53 Y220C mutation.
+
+Schram AM(1), Fellous M(2), LeDuke K(2), Schmid A(2), Dumbrava EE(3).
+
+Author information:
+(1)Department of Medicine, Memorial Sloan Kettering Cancer Center, New York, NY, 
+USA.
+(2)PMV Pharmaceuticals, Inc, Princeton, NJ, USA.
+(3)MD Anderson Cancer Center, The University of Texas, Houston, TX, USA.
+
+NCT04585750 (ClinicalTrials.gov).
+
+Plain Language Summary: Rezatapopt is a new drug being tested in clinical trials 
+to help treat people with advanced solid tumors that have a specific mutation 
+(Y220C) of the TP53 gene. Rezatapopt is designed to target p53 proteins that do 
+not function properly due to this mutation. This helps to restore the normal 
+function of the p53 proteins, so they can work to stop cancer cells from growing 
+and spreading. In the phase II PYNNACLE clinical trial, described here, the 
+effectiveness and safety of rezatapopt will be tested in patients with different 
+types of advanced cancer with a TP53 Y220C mutation and who do not have a single 
+nucleotide variant mutation in the KRAS gene (KRAS wild-type). This trial is for 
+adults (18 years of age and older) and teenagers (in selected countries) who 
+have already tried other treatments for their cancer that did not work or have 
+stopped working, or for those who are not eligible to have the standard 
+treatments that are available. To join this clinical trial, patients need to 
+have solid tumors that can be measured. Participants will take rezatapopt once a 
+day with food, over 21-day cycles. Doctors will closely monitor how the cancer 
+responds to the rezatapopt treatment and will check for any side effects. This 
+phase II clinical trial is already underway in several countries and will 
+include around 114 patients.
+
+DOI: 10.1080/14796694.2025.2557176
+PMC","Schram AM, Fellous M, LeDuke K, Schmid A, Dumbrava EE",Future Oncol,2025 Oct,2025,False,PHASE2,True,True,501,False,2026-05-17
+40543428,PMVP,NCT04585750,,NCT04585750,"Rezatapopt: A promising small-molecule ""refolder"" specific for TP53(Y220C) mutant tumors.","1. Neoplasia. 2025 Sep;67:101201. doi: 10.1016/j.neo.2025.101201. Epub 2025 Jun
+20.
+
+Rezatapopt: A promising small-molecule ""refolder"" specific for TP53(Y220C) 
+mutant tumors.
+
+Papavassiliou KA(1), Vassiliou AG(2), Papavassiliou AG(3).
+
+Author information:
+(1)First University Department of Respiratory Medicine, 'Sotiria' Chest 
+Hospital, Medical School, National and Kapodistrian University of Athens, 
+Athens, Greece.
+(2)First Department of Critical Care Medicine, 'Evangelismos' Hospital, Medical 
+School, National and Kapodistrian University of Athens, Athens, Greece.
+(3)Department of Biological Chemistry, Medical School, National and Kapodistrian 
+University of Athens, Athens, Greece. Electronic address: papavas@med.uoa.gr.
+
+Inactivation of p53 due to mutation is observed in approximately half of all 
+human cancer cases, therefore, restoration of the tumor suppressor function of 
+oncogenic p53 mutants represents an attractive and rational therapeutic 
+approach. Currently, multiple mutant p53 reactivators have been developed, but 
+only a handful have entered clinical trials [1]. PC14586 (rezatapopt) is an 
+orally available small-molecule reactivator of the Y220C-mutant p53 protein that 
+showed preliminary efficacy and a favorable safety profile in a phase I clinical 
+trial [2] and is now undergoing evaluation in a phase II clinical trial in 
+patients with advanced solid tumors harboring the TP53Y220C mutation 
+(NCT04585750). Although rezatapopt and other p53 mutant reactivators are under 
+clinical assessment, there are still many knowledge gaps that need to be filled 
+to unleash their full therapeutic potential. The preclinical data presented in a 
+recently published research article by Puzio-Kuter et al. achieve to enhance our 
+understanding of the mechanisms and effects of p53-Y220C reactivator compounds 
+and underscore the potential of targeting p53 mutants in cancer therapy [3]. 
+Through this spotlight article, we aim to summarize the findings and emphasize 
+the ","Papavassiliou KA, Vassiliou AG, Papavassiliou AG",Neoplasia,2025 Sep,2025,False,OTHER,False,False,501,False,2026-05-17
+41740031,PMVP,NCT04585750,,NCT04585750,"Phase 1 Study of Rezatapopt, a p53 Reactivator, in TP53 Y220C-Mutated Tumors.","1. N Engl J Med. 2026 Feb 26;394(9):872-883. doi: 10.1056/NEJMoa2508820.
+
+Phase 1 Study of Rezatapopt, a p53 Reactivator, in TP53 Y220C-Mutated Tumors.
+
+Dumbrava EE(1), Shapiro GI(2), Parikh AR(3), Johnson ML(4), Tolcher AW(5), 
+Thompson JA(6), El-Khoueiry AB(7), Vandross AL(5), Kummar S(8), Shepard DR(9), 
+LeDuke K(10), Sheehan L(10), Alland L(11), Haque A(10), Jalota D(10), Fellous 
+M(10), Schram AM(12).
+
+Author information:
+(1)University of Texas M.D. Anderson Cancer Center, Houston.
+(2)Dana-Farber Cancer Institute, Boston.
+(3)Massachusetts General Hospital, Boston.
+(4)Sarah Cannon Research Institute, Nashville.
+(5)NEXT Oncology, Austin, Texas.
+(6)Fred Hutchinson Cancer Center, Seattle.
+(7)University of Southern California Norris Comprehensive Cancer Center, Los 
+Angeles.
+(8)Oregon Health and Science University Knight Cancer Institute, Portland.
+(9)Cleveland Clinic Foundation, Cleveland.
+(10)PMV Pharmaceuticals, Princeton, NJ.
+(11)Leila Alland MD Consultancy, New York.
+(12)Memorial Sloan Kettering Cancer Center, New York.
+
+BACKGROUND: Rezatapopt is an investigational, first-in-class, oral, selective 
+p53 reactivator that specifically binds to Y220C-mutated p53, which stabilizes 
+p53 in its wild-type conformation and restores its functionality.
+METHODS: In this phase 1, single-group, dose-escalation and dose-optimization 
+study, we assigned heavily pretreated patients with locally advanced or 
+metastatic solid tumors harboring a TP53 Y220C mutation to receive rezatapopt 
+during continuous 21-day treatment cycles. The primary objectives were to 
+determine the maximum tolerated dose and recommended phase 2 dose. Primary end 
+points included dose-limiting toxic effects and adverse events. Secondary end 
+points included preliminary efficacy and pharmacokinetic features.
+RESULTS: A total of 77 patients received rezatapopt at one of eight escalating 
+doses: 150 mg, 300 mg, 600 mg, 1150 mg, 1500 mg, 2000 mg, or 2500 mg once daily 
+or 1500 mg twice daily. The maximum tole","Dumbrava EE, Shapiro GI, Parikh AR, Johnson ML, Tolcher AW",N Engl J Med,2026 Feb 26,2026,False,PHASE1,False,False,136,True,2026-05-17
+42003884,RGNX,NCT05693142,,NCT05693142,AAV-mediated gene transfer of a novel microdystrophin ameliorates pathology and enhances muscle function in a mouse model of DMD.,"1. Mol Ther Nucleic Acids. 2026 Mar 12;37(2):102901. doi: 
+10.1016/j.omtn.2026.102901. eCollection 2026 Jun 16.
+
+AAV-mediated gene transfer of a novel microdystrophin ameliorates pathology and 
+enhances muscle function in a mouse model of DMD.
+
+Owusu L(1), Kim S(1), Patel H(1), Foltz S(1), Chan GNY(1), Kim KH(1), Kopen 
+A(1), Yang L(1), Lawlor MW(2), Buss N(1), Cunningham JJ(1), Liu Y(1), Danos 
+O(1), Fiscella M(1).
+
+Author information:
+(1)REGENXBIO Inc., 9804 Medical Center Drive, Rockville, MD, USA.
+(2)Diverge Translational Science Laboratory, 247 W Freshwater Way, Suite 600, 
+Milwaukee, WI, USA.
+
+Use of adeno-associated virus (AAV)-mediated transfer of functional 
+microdystrophins to address Duchenne muscular dystrophy (DMD) has been 
+established. RGX-202, an AAV8 vector encoding a novel, optimized human 
+microdystrophin with an extended C-terminal domain, expressed under the Spc5-12 
+muscle-specific promoter, was evaluated for tolerability and efficacy in 
+dystrophin-deficient mdx mouse in 12- and 26-week studies at vector doses 
+ranging from 3 × 1013 to 5 × 1014 gc/kg. A single intravenous administration of 
+RGX-202 was well tolerated and led to robust, dose-dependent expression of 
+microdystrophin in skeletal and cardiac muscles at 12 weeks, which persisted to 
+26 weeks post-administration. Increased microdystrophin was associated with 
+recruitment of the dystrophin-associated protein complex to the sarcolemma, 
+particularly at doses ≥1 × 1014 gc/kg. Histologic and magnetic resonance imaging 
+examinations revealed marked and sustained suppression of dystrophic pathology 
+in all RGX-202-treated mice. Functionally, gains were observed in the in vitro 
+specific force of extensor digitorum longus muscle, in vivo grip strength, and 
+the rescue of treadmill and gait deficits. These findings provide preclinical 
+evidence for the therapeutic efficacy of RGX-202 at a minimum effective dose 
+(MED) of 1 × 1014 gc/kg in the murine DMD model. This MED served as the startin","Owusu L, Kim S, Patel H, Foltz S, Chan GNY",Mol Ther Nucleic Acids,2026 Jun 16,2026,False,OTHER,True,False,136,True,2026-05-17
+37942487,NGNE,NCT05228145,,NCT05228145,Efficacy of dual intracerebroventricular and intravitreal CLN5 gene therapy in sheep prompts the first clinical trial to treat CLN5 Batten disease.,,"Murray SJ, Wellby MP, Barrell GK, Russell KN, Deane AR",Front Pharmacol,2023,2023,False,OTHER,True,False,1232,False,2026-05-17
+37614821,NGNE,NCT05228145,,NCT05228145,Long-term safety and dose escalation of intracerebroventricular CLN5 gene therapy in sheep supports clinical translation for CLN5 Batten disease.,,"Mitchell NL, Murray SJ, Wellby MP, Barrell GK, Russell KN",Front Genet,2023,2023,False,OTHER,False,False,1232,False,2026-05-17
+39606837,SLS,NCT04229979,,NCT04229979,REGAL: galinpepimut-S vs. best available therapy as maintenance therapy for acute myeloid leukemia in second remission.,"1. Future Oncol. 2025 Jan;21(1):73-81. doi: 10.1080/14796694.2024.2433935. Epub 
+2024 Nov 28.
+
+REGAL: galinpepimut-S vs. best available therapy as maintenance therapy for 
+acute myeloid leukemia in second remission.
+
+Jamy O(1), Cicic D(2).
+
+Author information:
+(1)Division of Hematology/Oncology, Department of Medicine, University of 
+Alabama at Birmingham, Birmingham, AL, USA.
+(2)Department of Clinical Development, SELLAS Life Sciences Group, Inc., New 
+York, NY, USA.
+
+Patients with relapsed or refractory (r/r) acute myeloid leukemia (AML) have 
+very poor long-term outcomes. Allogeneic stem cell transplantation (allo-SCT) 
+can potentially cure some of these patients who are able to achieve a second or 
+greater remission with salvage chemotherapy. Unfortunately, several barriers 
+exist to transplantation and not all patients with r/r AML are able to proceed 
+to allo-SCT. Therefore, novel therapies to decrease the risk of relapse in these 
+patients are urgently needed. Wilms tumor 1 (WT1) protein has emerged as an 
+encouraging vaccine target in AML due to its overexpression in leukemic blast 
+cells and near absence in normal hematopoietic cells. Maintenance therapy with 
+galinpepimut-S, a multivalent heteroclitic WT1 peptide vaccine, holds promise in 
+early phase trials, in patients with AML by inducing a strong innate immune 
+response against the WT1 antigen, leading to the design of this international, 
+open-label, randomized clinical trial, named REGAL. Clinical trial registration: 
+https://clinicaltrials.gov/study/NCT04229979. The clinical trial identifier is 
+NCT04229979.
+
+Plain Language Summary: Maintenance therapy in acute myeloid leukemiaThe REGAL 
+trial is testing a new drug called galinpepimut-S (GPS), as a maintenance 
+therapy, in patients with a blood cancer called acute myeloid leukemia (AML) who 
+are in remission. Patients in remission do not have any evidence of leukemia, 
+and the goal of the maintenance therapy would be to prevent the leukemia from 
+co","Jamy O, Cicic D",Future Oncol,2025 Jan,2025,False,OTHER,False,False,501,False,2026-05-17
+41780062,STOK,NCT04740476,,NCT04740476,Zorevunersen in Children and Adolescents with Dravet Syndrome.,"1. N Engl J Med. 2026 Mar 5;394(10):969-982. doi: 10.1056/NEJMoa2506295.
+
+Zorevunersen in Children and Adolescents with Dravet Syndrome.
+
+Laux L(1), Sullivan J(2), Perry MS(3), Brunklaus A(4), Desurkar A(5), Schreiber 
+JM(6), Roberts CM(7), Knupp KG(8), Wheless JW(9), Wirrell EC(10), Ventola P(11), 
+Wang F(12), Meena(12), Lynch J(12), Parkerson KA(12), Ticho B(12), Cross JH(13); 
+MONARCH, ADMIRAL, SWALLOWTAIL, and LONGWING Study Groups.
+
+Collaborators: Ciliberto MA, Devinsky O, Knupp KG, Lallas M, Laux LC, Lee KH, 
+Marsh E, Perry MS, Phillips S, Reed L, Roberts CM, Saneto RP, Schreiber JM, 
+Sullivan J, Sweney MT, Thiele E, Wheless JW, Wirrell E, Brunklaus A, Cross JH, 
+Desurkar A, Tang S, Desur A.
+
+Author information:
+(1)From the Ann and Robert H. Lurie Children's Hospital of Chicago, Northwestern 
+University Feinberg School of Medicine, Chicago.
+(2)Department of Neurology, Benioff Children's Hospital, University of 
+California, San Francisco, San Francisco.
+(3)Cook Children's Medical Center, Fort Worth, TX.
+(4)University of Glasgow, Glasgow, United Kingdom.
+(5)Sheffield Children's Hospital NHS Foundation Trust, Sheffield, United 
+Kingdom.
+(6)Children's National Hospital, Washington, DC.
+(7)Oregon Health and Science University, Portland.
+(8)Children's Hospital Colorado, Aurora.
+(9)Le Bonheur Children's Hospital, University of Tennessee Health Science 
+Center, Memphis.
+(10)Mayo Clinic, Rochester, MN.
+(11)Cogstate, New Haven, CT.
+(12)Stoke Therapeutics, Bedford, MA.
+(13)Biomedical Research Centre, National Institute for Health and Care Research, 
+University College London, Great Ormond Street Institute of Child Health, 
+London.
+
+BACKGROUND: Dravet syndrome is a severe developmental and epileptic 
+encephalopathy caused primarily by SCN1A haploinsufficiency. Risks of sudden 
+unexpected death in epilepsy and cognitive deficits are higher among patients 
+with this syndrome than in the general population with epilepsy. The effects of 
+zorevunersen, an antisense oligonucleo","Laux L, Sullivan J, Perry MS, Brunklaus A, Desurkar A",N Engl J Med,2026 Mar 5,2026,False,OTHER,False,False,136,True,2026-05-17
+37916258,HUMA,NCT05908084,,NCT05908084,Expanded Utility of Human Acellular Vessel in Hemodialysis Access Surgery and Arterial Aneurysm Repair.,,"Nickerson MC, Thamba A, Rao V, Peterson DB, Peterson DA",Cureus,2023 Oct,2023,False,OTHER,False,False,1232,False,2026-05-17
+38345397,CRBU,NCT05722418,,NCT05722418,High-Specificity CRISPR-Mediated Genome Engineering in Anti-BCMA Allogeneic CAR T Cells Suppresses Allograft Rejection in Preclinical Models.,,"Degagné É, Donohoue PD, Roy S, Scherer J, Fowler TW",Cancer Immunol Res,2024 Apr 2,2024,False,OTHER,False,False,867,False,2026-05-17
+42102329,BCAX,NCT04429542,,NCT04429542,Ficerafusp Alfa (BCA101) With Pembrolizumab for Recurrent or Metastatic Head and Neck Squamous Cell Carcinoma: Two-Year Results of an Expansion Cohort of a Phase I/Ib Trial.,"1. J Clin Oncol. 2026 May 8:JCO2502027. doi: 10.1200/JCO-25-02027. Online ahead
+of  print.
+
+Ficerafusp Alfa (BCA101) With Pembrolizumab for Recurrent or Metastatic Head and 
+Neck Squamous Cell Carcinoma: Two-Year Results of an Expansion Cohort of a Phase 
+I/Ib Trial.
+
+Hanna GJ(1), Zandberg DP(2), Wong DJ(3), Sherman E(4), Sacco AG(5), Yilmaz E(6), 
+Hernando-Calvo A(7), Reiners RD(8), Bohr D(8), Salazar RL(8), O'Connell BC(8), 
+Raben D(8), Schulten J(8), Chung CH(9), Kaczmar J(10).
+
+Author information:
+(1)Center for Head and Neck Oncology, Dana-Farber Cancer Institute, Harvard 
+Medical School, Boston, MA.
+(2)UPMC Hillman Cancer Center, Pittsburgh, PA.
+(3)UCLA Medical Center, Los Angeles, CA.
+(4)Memorial Sloan-Kettering Cancer Center, New York, NY.
+(5)UC San Diego Health, Moores Cancer Center, La Jolla, CA.
+(6)Cleveland Clinic, Cleveland, OH.
+(7)Princess Margaret Cancer Centre, Toronto, ON, Canada.
+(8)Bicara Therapeutics Inc, Boston, MA.
+(9)Moffitt Cancer Center, Tampa, FL.
+(10)Hollings Cancer Center, Medical University of South Carolina, Charleston, 
+SC.
+
+PURPOSE: Patients with recurrent or metastatic head and neck squamous cell 
+carcinoma (R/M HNSCC) have a poor prognosis, particularly those with human 
+papillomavirus (HPV)-negative disease, in which elevated epidermal growth factor 
+receptor and transforming growth factor-β impair tumor penetration of immune 
+cells and lessen immunotherapy responses.
+METHODS: We present results from an expansion cohort of a first-in-human phase 
+I/Ib trial (ClinicalTrials.gov identifier: NCT04429542) evaluating first-line 
+treatment with ficerafusp alfa 1,500 mg once every week in combination with 
+pembrolizumab 200 mg once every 3 weeks administered intravenously in patients 
+with R/M HNSCC overexpressing PD-L1 (combined positive score ≥1). The primary 
+end point was safety. Secondary end points included objective response rate 
+(ORR), progression-free survival (PFS), duration of response (DOR), and overall 
+survival (OS).
+RESULTS","Hanna GJ, Zandberg DP, Wong DJ, Sherman E, Sacco AG",J Clin Oncol,2026 May 8,2026,False,PHASE1,True,False,136,True,2026-05-17
+37666539,GNLX,NCT05281471,,NCT05281471,"A phase III, multicenter, randomized study of olvimulogene nanivacirepvec followed by platinum-doublet chemotherapy and bevacizumab compared with platinum-doublet chemotherapy and bevacizumab in women with platinum-resistant/refractory ovarian cancer.",,"Holloway RW, Thaker P, Mendivil AA, Ahmad S, Al-Niaimi AN",Int J Gynecol Cancer,2023 Sep 4,2023,False,PHASE3,True,True,1232,False,2026-05-17
+41931048,EDIT,NCT05444894,,NCT05444894,CRISPR-Cas12a Gene Editing of HBG1 and HBG2 Promoters to Treat β-Thalassemia.,"1. N Engl J Med. 2026 Apr 2;394(13):1292-1301. doi: 10.1056/NEJMoa2501277.
+
+CRISPR-Cas12a Gene Editing of HBG1 and HBG2 Promoters to Treat β-Thalassemia.
+
+Frangoul H(1)(2), Hanna R(3), Walters MC(4)(5), Kao RL(6), Carroll C(1), McManus 
+M(1), Chang KH(7), Jaskolka MC(7), Kim K(7), Yu Q(7), Badamosi N(7), Mei B(7), 
+Afonja O(7), Thompson A(8); EdiThal Investigators.
+
+Collaborators: Thompson A, Hanna R, Mapara M, Bhatia M, Kumar R, Frangoul H, 
+Walters M, Kao R.
+
+Author information:
+(1)Sarah Cannon Research Institute, Nashville.
+(2)TriStar Centennial Children's Hospital, Nashville.
+(3)Department of Pediatric Hematology, Oncology, and Blood and Marrow 
+Transplantation, Cleveland Clinic, Cleveland.
+(4)School of Medicine, University of California, San Francisco, San Francisco.
+(5)Benioff Children's Hospital, Oakland, CA.
+(6)Division of Hematology, Oncology, and Transplantation, University of 
+Minnesota, Minneapolis.
+(7)Editas Medicine, Cambridge, MA.
+(8)Division of Hematology, Children's Hospital of Philadelphia, Philadelphia.
+
+BACKGROUND: Renizgamglogene autogedtemcel (reni-cel) is an investigational 
+clustered regularly interspaced short palindromic repeats (CRISPR)-Cas12a 
+gene-edited autologous hematopoietic stem-cell therapy. The therapy was designed 
+to disrupt the BCL11A binding sites in the HBG1 and HBG2 promoters to reactivate 
+fetal hemoglobin production for the treatment of transfusion-dependent 
+β-thalassemia.
+METHODS: We conducted a phase 1-2, multicenter, open-label, single-group study 
+of reni-cel in participants 18 to 35 years of age with transfusion-dependent 
+β-thalassemia. The participants received myeloablative conditioning with 
+busulfan before reni-cel infusion. The primary end points were neutrophil 
+engraftment by 42 days after infusion and frequency and severity of adverse 
+events. Participants were monitored for hemoglobin-related measures and 
+transfusion independence. The study was terminated early on the basis of the 
+sponsor's reassessment o","Frangoul H, Hanna R, Walters MC, Kao RL, Carroll C",N Engl J Med,2026 Apr 2,2026,False,OTHER,False,False,136,True,2026-05-17
+40886933,KALV,NCT05505916,,NCT05505916,Long-Term Safety and Effectiveness of Sebetralstat: Interim Analysis of KONFIDENT-S Open-label Extension.,"1. J Allergy Clin Immunol Pract. 2025 Nov;13(11):3094-3103.e5. doi: 
+10.1016/j.jaip.2025.08.020. Epub 2025 Aug 29.
+
+Long-Term Safety and Effectiveness of Sebetralstat: Interim Analysis of 
+KONFIDENT-S Open-label Extension.
+
+Farkas H(1), Anderson J(2), Bouillet L(3), Caballero T(4), Cancian M(5), Craig 
+T(6), Fukunaga A(7), Grivcheva-Panovska V(8), Guilarte M(9), Honda D(10), 
+Kanarek H(11), Kiani-Alikhan S(12), Kinaciyan T(13), Leguevaques D(14), 
+Longhurst HJ(15), Magerl M(16), Manning ME(17), Martinez-Saguer I(18), Melamed 
+I(19), O'Connor ME(20), Peter J(21), Savic S(22), Soteres DF(23), Staevska 
+M(24), Staubach P(25), Stobiecki M(26), Tachdjian R(27), Valerieva A(24), Yong 
+PFK(28), Hao J(29), Iverson M(29), Smith MD(29), Yea CM(29), Audhya PK(29), 
+Aygören-Pürsün E(30), Bernstein JA(31), Cohn DM(32), Lumry WR(33), Riedl MA(34), 
+Zanichelli A(35), Maurer M(16).
+
+Author information:
+(1)Hungarian Angioedema Center of Reference and Excellence, Department of 
+Internal Medicine and Haematology, Semmelweis University, Budapest, Hungary. 
+Electronic address: farkas.henriette@semmelweis.hu.
+(2)Clinical Research Center of Alabama, an Affiliate of AllerVie Health, 
+Birmingham, Ala.
+(3)T-RAIG Unit, CNRS, UMR 5525, University of Grenoble Alpes, CHU Grenoble 
+Alpes, TIMC, Grenoble, France; French National Reference Center for Angioedema 
+(CREAK), Internal Medicine Department, Grenoble University Hospital, Grenoble, 
+France.
+(4)Servicio de Alergia, Hospital Universitario La Paz, Hospital La Paz Health 
+Research Institute (IdiPAZ), Biomedical Research Network on Rare Diseases 
+(CIBERER, U754), Madrid, Spain.
+(5)Departmental Allergy Division, Department of Systems Medicine, University of 
+Padua, Padua, Italy.
+(6)Department of Medicine, Pediatrics, MFM, and Biomedical Sciences, Penn State 
+University, Hershey, Pa; Vinmec-VinUni Institute of Immunology, Vin University, 
+Hanoi, Vietnam; Center of Allergy and Clinical Immunology, Vinmec Times City 
+Hospital, Hanoi, Vietnam.
+(7)Dep","Farkas H, Anderson J, Bouillet L, Caballero T, Cancian M",J Allergy Clin Immunol Pract,2025 Nov,2025,False,OTHER,True,False,501,False,2026-05-17
+41252457,KALV,NCT05505916,,NCT05505916,Sebetralstat for On-Demand Treatment of Mucosal Hereditary Angioedema Attacks in KONFIDENT-S.,"1. Clin Transl Allergy. 2025 Nov;15(11):e70118. doi: 10.1002/clt2.70118.
+
+Sebetralstat for On-Demand Treatment of Mucosal Hereditary Angioedema Attacks in 
+KONFIDENT-S.
+
+Bernstein JA(1), Aygören-Pürsün E(2), Cancian M(3), Cohn DM(4), Craig 
+T(5)(6)(7), Grivcheva-Panovska V(8), Jordan A(9), Lumry WR(10), Martinez-Saguer 
+I(11), Melamed I(12), Ohmura K(13), Peter J(14)(15), Riedl MA(16), Soteres 
+DF(17), Staubach P(18), Stobiecki M(19), Chuang YH(20), Smith MD(20), Yea 
+CM(20), Audhya PK(20), Zanichelli A(21)(22), Farkas H(23).
+
+Author information:
+(1)University of Cincinnati College of Medicine and Bernstein Clinical Research 
+Center, Cincinnati, Ohio, USA.
+(2)University Hospital Frankfurt, Goethe University Frankfurt, Frankfurt, 
+Germany.
+(3)Departmental Allergy Division, Department of Systems Medicine, University of 
+Padua, Padua, Italy.
+(4)Amsterdam University Medical Center, University of Amsterdam, Amsterdam, the 
+Netherlands.
+(5)Department of Medicine, Pediatrics, MFM, and Biomedical Sciences, Penn State 
+University, Hershey, Pennsylvania, USA.
+(6)Vinmec-VinUni Institute of Immunology, Vin University, Hanoi, Vietnam.
+(7)Center of Allergy and Clinical Immunology, Vinmec Times City Hospital, Hanoi, 
+Vietnam.
+(8)University Clinic of Dermatology, School of Medicine, University Saints Cyril 
+and Methodus, Skopje, North Macedonia.
+(9)Department of Clinical Immunology and Allergy, Auckland City Hospital, 
+Te Toka Tumai, Auckland, New Zealand.
+(10)AARA Research Center, Dallas, Texas, USA.
+(11)HZRM Haemophilia Center Rhein Main, Frankfurt, Germany.
+(12)IMMUNOe Research Center, Centennial, Colorado, USA.
+(13)Institute of Preventive Medical Sciences, Health Sciences University of 
+Hokkaido, Hokkaido, Japan.
+(14)Division of Allergology and Clinical Immunology, Department of Medicine, 
+Groote Schuur Hospital, University of Cape Town, Cape Town, South Africa.
+(15)Allergy and Immunology Unit, University of Cape Town Lung Institute, Cape 
+Town, South Africa.
+(16)University of ","Bernstein JA, Aygören-Pürsün E, Cancian M, Cohn DM, Craig T",Clin Transl Allergy,2025 Nov,2025,False,OTHER,False,False,501,False,2026-05-17
+37396808,CLNN,NCT05299658,,NCT05299658,"Efficacy and safety of CNM-Au8 in amyotrophic lateral sclerosis (RESCUE-ALS study): a phase 2, randomised, double-blind, placebo-controlled trial and open label extension.",,"Vucic S, Menon P, Huynh W, Mahoney C, Ho KS",EClinicalMedicine,2023 Jun,2023,False,PHASE2,True,True,1232,False,2026-05-17
+40489964,CALC,NCT06374797,,NCT06374797,Inhibition of Calcium Release-Activated Calcium Channels to Treat Acute Kidney Injury: Design and Rationale of the KOURAGE Study a Randomized Trial.,"1. Am J Nephrol. 2026;57(1):42-52. doi: 10.1159/000546863. Epub 2025 Jun 9.
+
+Inhibition of Calcium Release-Activated Calcium Channels to Treat Acute Kidney 
+Injury: Design and Rationale of the KOURAGE Study a Randomized Trial.
+
+Chawla LS(1), Murray PT(2), Goldstein SL(3), Cunningham A(4), Hebbar S(4), 
+Wunderink RG(5), Chertow GM(6).
+
+Author information:
+(1)Veterans Affairs Medical Center, San Diego, California, USA.
+(2)School of Medicine, University College Dublin, Dublin, Ireland.
+(3)University of Cincinnati College of Medicine, Center for Acute Care 
+Nephrology Cincinnati Children's Hospital Medical Center, Cincinnati, Ohio, USA.
+(4)CalciMedica, Inc., La Jolla, California, USA.
+(5)Northwestern University Feinberg School of Medicine, Division of Pulmonary 
+and Critical Care Medicine, Chicago, Illinois, USA.
+(6)Departments of Medicine, Epidemiology and Population Health, and Health 
+Policy, Stanford University School of Medicine, Stanford, California, USA, 
+gchertow@stanford.edu.
+
+<p>Introduction: Patients with severe acute kidney injury (AKI) with associated 
+acute hypoxemic respiratory failure (AHRF) experience poorer outcomes, including 
+higher rates of in-hospital mortality, relative to patients with less severe 
+AKI, or those without associated AHRF. Zegocractin is a calcium 
+release-activated calcium (CRAC) channel inhibitor with potent anti-inflammatory 
+and pulmonary endothelial protective properties. Preclinical and early phase 
+clinical studies suggest that zegocractin may be an effective agent for the 
+treatment of AKI. Methods: KOURAGE (NCT06374797) is a multicenter, phase 2, 
+randomized, double blind, placebo-controlled trial that aims to enroll 
+approximately 150 patients with severe AKI and AHRF. Eligible patients will be 
+randomized 1:1 to receive a total of five daily doses of zegocractin intravenous 
+emulsion (Auxora™) or matching placebo. The objective was to evaluate the safety 
+and efficacy of Auxora in patients with severe AKI, with the primar","Chawla LS, Murray PT, Goldstein SL, Cunningham A, Hebbar S",Am J Nephrol,2026,2026,False,OTHER,True,True,136,True,2026-05-17
+39586304,VTRS,NCT05648500,,NCT05648500,"Cenerimod, a sphingosine-1-phosphate receptor modulator, versus placebo in patients with moderate-to-severe systemic lupus erythematosus (CARE): an international, double-blind, randomised, placebo-controlled, phase 2 trial.","1. Lancet Rheumatol. 2025 Jan;7(1):e21-e32. doi: 10.1016/S2665-9913(24)00246-7. 
+Epub 2024 Nov 22.
+
+Cenerimod, a sphingosine-1-phosphate receptor modulator, versus placebo in 
+patients with moderate-to-severe systemic lupus erythematosus (CARE): an 
+international, double-blind, randomised, placebo-controlled, phase 2 trial.
+
+Askanase AD(1), D'Cruz D(2), Kalunian K(3), Merrill JT(4), Navarra SV(5), 
+Cahuzac C(6), Cornelisse P(7), Murphy MJ(7), Strasser DS(7), Trokan L(8), 
+Berkani O(7).
+
+Author information:
+(1)Columbia University Lupus Center, Division of Rheumatology, Columbia 
+University College of Physicians & Surgeons, Columbia University, New York, NY, 
+USA. Electronic address: ada20@cumc.columbia.edu.
+(2)Department of Medicine, Guy's and St Thomas' Hospital, London, UK.
+(3)Department of Medicine, University of California, San Diego, San Diego, CA, 
+USA.
+(4)Division of Rheumatology, Oklahoma Medical Research Foundation, Oklahoma 
+City, OK, USA.
+(5)Clinical Projects, Arthritis and Clinical Immunology Program, University of 
+Santo Tomas, Manila, Philippines.
+(6)Data and Statistical Sciences Department, Hoffmann-La Roche Basel, 
+Switzerland.
+(7)Idorsia Pharmaceuticals, Allschwil, Switzerland.
+(8)Denali Therapeutics, San Francisco, CA, USA.
+
+BACKGROUND: Sphingosine-1-phosphate (S1P) is a signalling molecule that has an 
+inhibitory role in atherosclerosis, inflammation, cell proliferation, and 
+immunity. Cenerimod is a selective S1P1 receptor modulator under investigation 
+for the treatment of systemic lupus erythematosus (SLE). We aimed to determine 
+the efficacy, safety, and tolerability of four doses of cenerimod in adults with 
+moderate-to-severe SLE receiving standard of care background therapy.
+METHODS: CARE was a double-blind, randomised, placebo-controlled, phase 2 trial, 
+in adults (aged 18-75 years) with moderate-to-severe SLE (a score of at least 6 
+out of 105 on the SLE disease activity index-2000, modified to exclude 
+leukopenia [mSLEDAI-2K] score). Part","Askanase AD, D'Cruz D, Kalunian K, Merrill JT, Navarra SV",Lancet Rheumatol,2025 Jan,2025,False,PHASE2,True,True,501,False,2026-05-17
+39875683,GRCE,NCT05995405,,NCT05995405,"Description of STRIVE-ON Study Protocol: Safety and Tolerability of GTX-104 (Nimodipine Injection for IV Infusion) Compared with Oral Nimodipine in Patients Hospitalized for Aneurysmal Subarachnoid Hemorrhage (aSAH): A Prospective, Randomized, Phase III Trial (STRIVE-ON).","1. Neurocrit Care. 2025 Jun;42(3):1107-1117. doi: 10.1007/s12028-024-02207-8.
+Epub  2025 Jan 28.
+
+Description of STRIVE-ON Study Protocol: Safety and Tolerability of GTX-104 
+(Nimodipine Injection for IV Infusion) Compared with Oral Nimodipine in Patients 
+Hospitalized for Aneurysmal Subarachnoid Hemorrhage (aSAH): A Prospective, 
+Randomized, Phase III Trial (STRIVE-ON).
+
+Choi AH(1), Chou SY(2), Ducruet AF(3), Kimberly WT(4), Loch Macdonald R(5), 
+Rabinstein AA(6).
+
+Author information:
+(1)Division of Neurocritical Care, Department of Neurosurgery, UTHealth Houston, 
+Houston, TX, USA.
+(2)Division of Neurocritical Care, The Ken and Ruth Davee Department of 
+Neurology, Northwestern Feinberg School of Medicine, Chicago, IL, USA.
+(3)Neurosurgery, Barrow Neurological Institute, Phoenix, AZ, USA.
+(4)Division of Neurocritical Care, Massachusetts General Hospital and Department 
+of Neurology, Harvard Medical School, Boston, MA, USA.
+(5)Community Regional Medical Center, Community Neurological Institute and 
+Community Health Partners, Fresno, CA, USA. l.macdonald@gracetx.com.
+(6)Department of Neurology, Mayo Clinic, Rochester, MN, USA.
+
+Oral nimodipine is the only drug approved in North America for patients with 
+aneurysmal subarachnoid hemorrhage (aSAH). However, bioavailability is variable 
+and frequently poor, leading to fluctuations in peak plasma concentrations that 
+cause dose-limiting hypotension. Furthermore, administration is problematic in 
+patients who cannot swallow. An oral liquid formulation exists but causes 
+diarrhea. An intravenous nimodipine formulation (GTX-104) has been developed 
+that has bioavailability approaching 100% and is not affected by feeding or 
+gastrointestinal absorption. GTX-104 causes less hypotension and has more 
+consistent peak plasma concentrations than oral nimodipine in human volunteers. 
+Herein, we describe the protocol of a prospective, randomized, open-label 
+safety, and tolerability study of GTX-104 compared with oral nimodipine in","Choi AH, Chou SY, Ducruet AF, Kimberly WT, Loch Macdonald R",Neurocrit Care,2025 Jun,2025,False,PHASE3,True,True,501,False,2026-05-17
+37592858,INAB,NCT05664243,,NCT05664243,γδ T cells: Major advances in basic and clinical research in tumor immunotherapy.,,"Zhao Y, Dong P, He W, Zhang J, Chen H",Chin Med J (Engl),2024 Jan 5,2024,False,OTHER,False,False,867,False,2026-05-17
+39955261,ABOS,NCT06335173,,NCT06335173,"Biofluid biomarker changes following treatment with sabirnetug (ACU193) in INTERCEPT-AD, a phase 1 trial in early Alzheimer's disease.","1. J Prev Alzheimers Dis. 2025 Apr;12(4):100082. doi:
+10.1016/j.tjpad.2025.100082.  Epub 2025 Feb 17.
+
+Biofluid biomarker changes following treatment with sabirnetug (ACU193) in 
+INTERCEPT-AD, a phase 1 trial in early Alzheimer's disease.
+
+Cline EN(1), Antwi-Berko D(2), Sundell K(3), Johnson E(3), Hyland M(3), Zhang 
+H(3), Vanderstichele H(3), Kaplow J(3), Dean RA(3), Stoops E(4), Vanmechelen 
+E(4), Koel-Simmelink MJA(2), Teunissen CE(2), Sethuraman G(3), Feaster T(3), 
+Siemers E(3), Jerecic J(3).
+
+Author information:
+(1)Acumen Pharmaceuticals, Inc, 1210-1220 Washington St., Suite 210, Newton, MA 
+02465, USA. Electronic address: ecline@acumenpharm.com.
+(2)Neurochemistry Laboratory, Department of Laboratory Medicine, Amsterdam UMC, 
+Amsterdam, the Netherlands.
+(3)Acumen Pharmaceuticals, Inc, 1210-1220 Washington St., Suite 210, Newton, MA 
+02465, USA.
+(4)ADx NeuroSciences, Technologiepark 6, Gent, Belgium.
+
+Erratum in
+    J Prev Alzheimers Dis. 2025 Aug;12(7):100217. doi: 
+10.1016/j.tjpad.2025.100217.
+
+OBJECTIVE: Sabirnetug (ACU193) is a humanized monoclonal antibody selective for 
+soluble amyloid beta oligomers (AβOs), synaptotoxins that are early and 
+persistent triggers of Alzheimer's disease (AD). Sabirnetug pharmacodynamics 
+were examined in the INTERCEPT-AD phase 1 study in mild cognitive impairment and 
+mild dementia due to AD (NCT04931459) using biofluid biomarkers associated with 
+Aβ and tau pathology, synaptic dysfunction, neuroinflammation, and 
+neurodegeneration.
+METHODS: INTERCEPT-AD was a randomized, first-in-human study of sabirnetug 
+versus placebo administered as a single (SAD; 2, 10, 25, 60 mg/kg) or multiple 
+(MAD; three doses of 10 or 60 mg/kg every 4 weeks [Q4W] or 25 mg/kg Q2W) 
+ascending doses. Biomarkers were measured pre-/post-dose in CSF and EDTA-plasma. 
+Correlations of biomarker changes versus dose, exposure duration, and target 
+engagement were determined.
+RESULTS: In MAD cohorts, CSF pTau181 decreased significantly (60 mg/kg Q4W, p = 
+0.","Cline EN, Antwi-Berko D, Sundell K, Johnson E, Hyland M",J Prev Alzheimers Dis,2025 Apr,2025,False,PHASE1,False,False,501,False,2026-05-17
+39800458,ABOS,NCT06335173,,NCT06335173,"INTERCEPT-AD, a phase 1 study of intravenous sabirnetug in participants with mild cognitive impairment or mild dementia due to Alzheimer's disease.","1. J Prev Alzheimers Dis. 2025 Jan;12(1):100005. doi:
+10.1016/j.tjpad.2024.100005.  Epub 2025 Jan 1.
+
+INTERCEPT-AD, a phase 1 study of intravenous sabirnetug in participants with 
+mild cognitive impairment or mild dementia due to Alzheimer's disease.
+
+Siemers E(1), Feaster T(2), Sethuraman G(2), Sundell K(2), Skljarevski V(2), 
+Cline EN(2), Zhang H(2), Jerecic J(2), Honig LS(3), Salloway S(4), Sperling 
+R(5), Trame MN(6), Dodds MG(6), Johnson K(7).
+
+Author information:
+(1)Acumen Pharmaceuticals, Newton, MA, USA. Electronic address: 
+esiemers@acumenpharm.com.
+(2)Acumen Pharmaceuticals, Newton, MA, USA.
+(3)Columbia University Irving Medical Center, New York, NY, USA.
+(4)Butler Hospital and Brown University, Providence, RI, USA.
+(5)Harvard Medical School, Boston, MA, USA.
+(6)Certara USA, Inc., Princeton NJ, USA.
+(7)CenExel iResearch, Atlanta, GA, USA.
+
+Erratum in
+    J Prev Alzheimers Dis. 2025 Aug;12(7):100213. doi: 
+10.1016/j.tjpad.2025.100213.
+
+BACKGROUND: Soluble species of multimeric amyloid-beta including globular 
+amyloid-beta oligomers (AβOs) and linear amyloid-beta protofibrils are toxic to 
+neurons. Sabirnetug (ACU193) is a humanized monoclonal antibody, raised against 
+globular species of soluble AβO, that has over 650-fold greater binding affinity 
+for AβOs over monomers and appears to have relatively little binding to amyloid 
+plaque.
+OBJECTIVES: To assess safety, pharmacokinetics, and exploratory measures 
+including target engagement, biomarker effects, and clinical efficacy of 
+sabirnetug in participants with early symptomatic Alzheimer's disease (AD; 
+defined as mild cognitive impairment and mild dementia due to AD).
+DESIGN: Randomized, double-blind, placebo-controlled, ascending dose 
+first-in-human phase 1 study.
+SETTING: Fifteen study centers in the United States.
+PARTICIPANTS: Sixty-five participants with early symptomatic AD.
+INTERVENTION: Participants received one infusion of sabirnetug 2 mg/kg, 10 
+mg/kg, 25 mg/kg, 60 mg/kg, or placebo (Part A) o","Siemers E, Feaster T, Sethuraman G, Sundell K, Skljarevski V",J Prev Alzheimers Dis,2025 Jan,2025,False,PHASE1,False,False,501,False,2026-05-17
+40222048,LONA,NCT05696626,,NCT05696626,"ELAINE 3: phase 3 study of lasofoxifene plus abemaciclib to treat ER+/HER2-, ESR1-mutated, metastatic breast cancer.","1. Future Oncol. 2025 May;21(11):1317-1324. doi: 10.1080/14796694.2025.2481825. 
+Epub 2025 Apr 13.
+
+ELAINE 3: phase 3 study of lasofoxifene plus abemaciclib to treat ER+/HER2-, 
+ESR1-mutated, metastatic breast cancer.
+
+Goetz MP(1), Wander SA(2), Bachelot T(3), de Nonneville A(4), Gal-Yam EN(5), 
+Sammons SL(6), Shen S(7), Twelves C(8), Boruta G(9), Portman DJ(9), Damodaran 
+S(10).
+
+Author information:
+(1)Department of Oncology, Mayo Clinic, Rochester, MN, USA.
+(2)Massachusetts General Hospital, Harvard Medical School, Boston, MA, USA.
+(3)Department of Medical Oncology, Centre Leon Berard, Lyon, France.
+(4)Department of Medical Oncology, Institut Paoli Calmettes, Aix Marseille 
+Université, Centre de Recherche en Cancérologie de Marseille (CRCM), Inserm 
+U1068, CNRS U7258, Marseille, France.
+(5)Oncology Department, Breast Oncology Institute Sheba Medical Center, Ramat 
+Gan, Israel.
+(6)Dana Farber Cancer Institute, Harvard Medical School, Boston, MA, USA.
+(7)Department of Medicine, Memorial Sloan Kettering Cancer Center/Evelyn H. 
+Lauder Breast and Imaging Center, New York, NY, USA.
+(8)Department of Medical Oncology, Leeds Teaching Hospitals NHS Trust, Leeds, 
+UK.
+(9)Sermonix Pharmaceuticals, Columbus, OH, USA.
+(10)Department of Breast Medical Oncology, MD Anderson Cancer Center, Houston, 
+TX, USA.
+
+Endocrine therapy (ET) is recommended for patients with estrogen 
+receptor-positive (ER+) metastatic breast cancer (mBC), but most patients will 
+develop treatment resistance, often due to mutations in the ER-α-coding gene, 
+ESR1. Therapeutic options are limited for endocrine-resistant mBC, particularly 
+following treatment with a cyclin-dependent kinase 4/6 inhibitor (CDK4/6i). 
+Lasofoxifene had anti-tumor activity in two separate phase 2, open-label studies 
+(ELAINE 1 and 2) when given as monotherapy or combined with abemaciclib. The 
+phase 3, randomized ELAINE 3 trial will evaluate the efficacy and safety of 
+lasofoxifene/abemaciclib versus fulvestrant/abemaciclib for loc","Goetz MP, Wander SA, Bachelot T, de Nonneville A, Gal-Yam EN",Future Oncol,2025 May,2025,False,PHASE3,True,True,501,False,2026-05-17
+40788460,GOSS,NCT04816604,,NCT04816604,Seralutinib for the Treatment of Pulmonary Arterial Hypertension in Adults: TORREY Open-Label Extension Study.,"1. Adv Ther. 2025 Oct;42(10):5104-5123. doi: 10.1007/s12325-025-03297-2. Epub
+2025  Aug 11.
+
+Seralutinib for the Treatment of Pulmonary Arterial Hypertension in Adults: 
+TORREY Open-Label Extension Study.
+
+Sitbon O(1), Sahay S(2), Escribano Subías P(3), Zolty RL(4), Kingrey JF(5), Ryan 
+JJ(6), Sobol I(7), Sood N(8), Benza RL(9), Channick RN(10), Chin KM(11), Frantz 
+RP(12), Ghofrani HA(13)(14), Hemnes AR(15), McLaughlin VV(16), Vachiéry JL(17), 
+Zamanian RT(18), Ter Veer A(19), Roscigno RF(19), Mottola D(19), Parsley E(19), 
+Aranda R(19), Zisman LS(19), Howard LS(20); TORREY Study Investigators.
+
+Author information:
+(1)Centre de Référence de l'Hypertension Pulmonaire (Réseau PulmoTension) 
+Service de Pneumologie et Soins Intensifs Respiratoires, Université 
+Paris-Saclay/Hôpital Bicêtre, 78, rue Général Leclerc, 94270, Le 
+Kremlin-Bicêtre, France. olivier.sitbon@aphp.fr.
+(2)Houston Methodist Hospital/Weill Cornell Medicine, Houston, TX, USA.
+(3)University Hospital 12 de Octubre, CIBER CV, Complutense University, Madrid, 
+Spain.
+(4)University of Nebraska Medical Center, Omaha, NE, USA.
+(5)INTEGRIS Health Pulmonary Hypertension Center of Oklahoma, Oklahoma City, OK, 
+USA.
+(6)University of Utah Health, Salt Lake City, UT, USA.
+(7)New York Presbyterian/Weill Cornell Medical Center, New York, NY, USA.
+(8)University of California Davis Medical Center, Sacramento, CA, USA.
+(9)Icahn School of Medicine at Mount Sinai, New York, NY, USA.
+(10)UCLA Medical Center, Los Angeles, CA, USA.
+(11)UT Southwestern Medical Center, Dallas, TX, USA.
+(12)Mayo Clinic, Rochester, MN, USA.
+(13)Universities of Giessen and Marburg Lung Center (UGMLC), Institute for Lung 
+Health (ILH), Cardio-Pulmonary Institute (CPI), Member of the German Center for 
+Lung Research (DZL), Giessen, Germany.
+(14)Department of Medicine, Imperial College London, London, UK.
+(15)Vanderbilt University, Nashville, TN, USA.
+(16)University of Michigan, Ann Arbor, MI, USA.
+(17)Université Libre de Bruxelles, HUB - Hôpital Er","Sitbon O, Sahay S, Escribano Subías P, Zolty RL, Kingrey JF",Adv Ther,2025 Oct,2025,False,OTHER,True,False,501,False,2026-05-17
+39475591,CRDF,NCT06106308,,NCT06106308,"Onvansertib in Combination With Chemotherapy and Bevacizumab in Second-Line Treatment of KRAS-Mutant Metastatic Colorectal Cancer: A Single-Arm, Phase II Trial.","1. J Clin Oncol. 2025 Mar;43(7):840-851. doi: 10.1200/JCO-24-01266. Epub 2024 Oct
+ 30.
+
+Onvansertib in Combination With Chemotherapy and Bevacizumab in Second-Line 
+Treatment of KRAS-Mutant Metastatic Colorectal Cancer: A Single-Arm, Phase II 
+Trial.
+
+Ahn DH(1), Ridinger M(2), Cannon TL(3), Mendelsohn L(4), Starr JS(5), Hubbard 
+JM(6), Kasi A(7), Barzi A(8), Samuëlsz E(2), Karki A(2), Subramanian RA(2), 
+Yemane D(2), Kim R(2), Wu CC(2), Croucher PJP(2), Smeal T(2), Kabbinavar FF(2), 
+Lenz HJ(9).
+
+Author information:
+(1)Division of Medical Oncology, Mayo Clinic, Phoenix, AZ.
+(2)Cardiff Oncology Inc, San Diego, CA.
+(3)Inova Schar Cancer Institute, Fairfax, VA.
+(4)Carti Cancer Center, Little Rock, AR.
+(5)Division of Hematology and Oncology, Mayo Clinic, Jacksonville, FL.
+(6)Division of Oncology, Department of Medicine, Mayo Clinic, Rochester, MN.
+(7)Division of Medical Oncology, University of Kansas Medical Center, Kansas 
+City, KS.
+(8)Division of Medical Oncology and Therapeutics, City of Hope Comprehensive 
+Cancer Center, Duarte, CA.
+(9)Division of Oncology, University of Southern California Norris Comprehensive 
+Cancer Center, Los Angeles, CA.
+
+Erratum in
+    J Clin Oncol. 2025 Jan;43(1):113. doi: 10.1200/JCO-24-02458.
+
+PURPOSE: This phase II study evaluated the efficacy and tolerability of 
+onvansertib, a polo-like kinase 1 (PLK1) inhibitor, in combination with 
+fluorouracil, leucovorin, and irinotecan (FOLFIRI) + bevacizumab for the 
+second-line treatment of KRAS-mutant metastatic colorectal cancer (mCRC).
+PATIENTS AND METHODS: This multicenter, open-label, single-arm study enrolled 
+patients with KRAS-mutated mCRC previously treated with oxaliplatin and 
+fluorouracil with or without bevacizumab. Patients received onvansertib (15 
+mg/m2 once daily on days 1-5 and 15-19 of a 28-day cycle) and FOLFIRI + 
+bevacizumab (days 1 and 15). The primary end point was the objective response 
+rate (ORR), and secondary endpoints included progression-free survival (PFS), 
+durati","Ahn DH, Ridinger M, Cannon TL, Mendelsohn L, Starr JS",J Clin Oncol,2025 Mar,2025,False,PHASE2,True,True,501,False,2026-05-17
+38508449,RNXT,NCT03257033,,NCT03257033,Double-Balloon Catheter-Mediated Transarterial Chemotherapy Delivery in a Swine Model: A Mechanism Recruiting the Vasa Vasorum for Localized Therapies.,,"Farsad K, Novelli PM, Laing C, Gandhi RT, Cynamon J",J Vasc Interv Radiol,2024 Jul,2024,False,OTHER,False,False,867,False,2026-05-17
+40238563,FHTX,NCT04891757,,NCT04891757,"A Phase I Study of FHD-286, a Dual BRG1/BRM (SMARCA4/SMARCA2) Inhibitor, in Patients with Advanced Myeloid Malignancies.","1. Clin Cancer Res. 2025 Jun 13;31(12):2327-2338. doi: 
+10.1158/1078-0432.CCR-24-3790.
+
+A Phase I Study of FHD-286, a Dual BRG1/BRM (SMARCA4/SMARCA2) Inhibitor, in 
+Patients with Advanced Myeloid Malignancies.
+
+DiNardo CD(1), Fathi AT(2), Kishtagari A(3), Bhalla KN(1), Quintás-Cardama A(4), 
+Reilly SA(4), Almon C(4), Patriquin C(4), Nabhan S(4), Healy K(4), Hickman D(4), 
+Collins MP(4), Khalil A(4), Corrigan D(4), Zhao T(4), Piel J(4), Lyons K(4), 
+Horrigan K(4), Schuck V(5), Martin P(5), Elliott G(4), Lahr DL(4), Bosinger 
+M(6), D'Aco K(6), Smolen GA(4), Hentemann M(4), Loghavi S(7), Agresta S(4), 
+Savona MR(3), Stein EM(8).
+
+Author information:
+(1)Department of Leukemia, The University of Texas MD Anderson Cancer Center, 
+Houston, Texas.
+(2)Massachusetts General Hospital Cancer Center, Boston, Massachusetts.
+(3)Vanderbilt-Ingram Cancer Center, Vanderbilt University Medical Center, 
+Nashville, Tennessee.
+(4)Foghorn Therapeutics Inc., Cambridge, Massachusetts.
+(5)Certara Integrated Drug Development, Princeton, New Jersey.
+(6)Diamond Age Data Science, LLC, Boston, Massachusetts.
+(7)Division of Pathology/Laboratory Medicine, Department of Hematopathology, The 
+University of Texas MD Anderson Cancer Center, Houston, Texas.
+(8)Leukemia Service, Memorial Sloan Kettering Cancer Center, New York, New York.
+
+PURPOSE: Safety and preliminary clinical activity of FHD-286, a dual BRG1/BRM 
+(Brahma related gene 1/Brahma homolog) inhibitor, were evaluated in patients 
+with relapsed/refractory acute myeloid leukemia or myelodysplastic syndrome.
+PATIENTS AND METHODS: In this multicenter, open-label, phase I, dose-escalation 
+study (NCT04891757), patients received FHD-286 orally once daily at 2.5, 5, 7.5, 
+and 10 mg.
+RESULTS: Forty patients (median age: 65.5 years; 85% with adverse genetic 
+status; and 65% with ≥3 prior therapy lines) received FHD-286 for 28 days 
+(median). FHD-286 was not tolerated at 10 mg once daily. Across all doses, 
+treatment-related adverse events (TRAE) were","DiNardo CD, Fathi AT, Kishtagari A, Bhalla KN, Quintás-Cardama A",Clin Cancer Res,2025 Jun 13,2025,False,PHASE1,False,False,501,False,2026-05-17
+40073831,GLSI,NCT05232916,,NCT05232916,Prognosis After Pathologic Complete Response to Neoadjuvant Therapy in Early-Stage Breast Cancer: A Population-Based Study.,"1. J Natl Compr Canc Netw. 2025 Mar 12;23(4):e247093. doi:
+10.6004/jnccn.2024.7093.
+
+Prognosis After Pathologic Complete Response to Neoadjuvant Therapy in 
+Early-Stage Breast Cancer: A Population-Based Study.
+
+Boman C(1)(2), Tranchell C(2), Liu X(1), Eriksson Bergman L(1)(3), Toli MA(1), 
+Bergh J(1)(2), Foukakis T(1)(2), Matikas A(1)(2).
+
+Author information:
+(1)Oncology/Pathology Department, Karolinska Institutet, Stockholm, Sweden.
+(2)Breast Center, Karolinska Comprehensive Cancer Center, Stockholm, Sweden.
+(3)Department of Surgery and Oncology, Capio Sankt Göran Hospital, Stockholm, 
+Sweden.
+
+BACKGROUND: Pathologic complete response (pCR) following neoadjuvant 
+chemotherapy (NACT) for early-stage breast cancer is prognostic, but not the 
+sole surrogate marker for long-term outcome at a trial level, given that 
+recurrence risk persists in patients who achieve pCR. This study aimed to 
+investigate factors affecting the outcome of patients who achieve pCR.
+METHODS: This population-based cohort study prospectively enrolled patients who 
+received NACT for nonmetastatic breast cancer between 2007 and 2020 in the 
+Stockholm-Gotland region, which comprises 25% of the entire Swedish population. 
+The primary endpoint was distant relapse-free survival (DRFS), defined as time 
+from surgery to distant recurrence or death from any cause.
+RESULTS: Median follow-up from surgery was 5.9 years. Among 2,487 patients, 661 
+(26.6%) attained pCR. Several factors were independently associated with DRFS in 
+patients with pCR, including increasing age (adjusted hazard ratio [aHR], 1.04; 
+95% CI, 1.01-1.06), T3/T4 stage (aHR, 2.02; 95% CI, 1.05-3.87), and HER2 
+positivity (aHR, 0.34; 95% CI, 0.17-0.68). Node positivity predicted distant 
+recurrence during the first year postsurgery (aHR, 2.84; 95% CI, 1.16-6.94), 
+whereas estrogen receptor positivity predicted distant recurrence at 5 to 10 
+years (aHR, 4.30; 95% CI, 1.06-17.49). The rate of central nervous system 
+relapse as the first sit","Boman C, Tranchell C, Liu X, Eriksson Bergman L, Toli MA",J Natl Compr Canc Netw,2025 Mar 12,2025,False,OTHER,False,False,501,False,2026-05-17
+39697325,PHIO,NCT06014086,,NCT06014086,Self-delivering RNAi immunotherapeutic PH-762 silences PD-1 to generate local and abscopal antitumor efficacy.,,"Cuiffo B, Maxwell M, Yan D, Guemiri R, Boone A",Front Immunol,2024,2024,False,OTHER,False,False,867,False,2026-05-17

@@ -1,0 +1,9 @@
+ticker,drug_name,applicant,pdufa_date,days_to_pdufa,regulatory_signal,is_breakthrough,is_priority,is_upcoming,adcomm_vote,has_adcomm
+AVIR,avir-001,Atea Pharma,2026-11-21,190,POSITIVE,False,False,True,PENDING,False
+NGNE,ngne-001,Neurogene,2026-12-21,220,POSITIVE,False,True,True,PENDING,True
+IMUX,imux-001,Immunic,2026-11-19,188,POSITIVE,True,True,True,,True
+ARCT,arct-001,Arcturus,2027-02-28,289,POSITIVE,True,False,True,PENDING,False
+REPL,repl-001,Replimune,2026-11-09,178,POSITIVE,True,False,True,PENDING,False
+TERN,tern-001,Terns Pharma,2026-08-13,90,POSITIVE,False,True,True,POSITIVE,True
+ACMR,acmr-001,ACM Bio,2027-03-07,296,STRONG_POSITIVE,True,False,True,PENDING,True
+KRTX,krtx-001,Karuna,2026-08-10,87,STRONG_POSITIVE,False,False,True,,True

@@ -1,0 +1,6 @@
+ticker,outcome_type,outcome_date,logged_date,binary_outcome,r1e_pos_estimate,r1e_composite,clinical_score,options_score,ma_score,capital_score,implied_pos_no_ma,pos_gap,pos_error,pos_squared_error,market_pos_error,market_squared_error,days_to_catalyst_at_score,stock_price_at_score,phase,conditions,drug_names,catalyst_date,was_manual_override,source_url,notes,nct_id
+AVIR,CLINICAL_SUCCESS,2025-08-15,2026-05-13,1.0,,,,,,,,,,,,,0,,,,,,False,https://example.com/AVIR,Test outcome for AVIR,
+NGNE,CLINICAL_FAILURE,2025-10-02,2026-05-13,0.0,,,,,,,,,,,,,0,,,,,,False,https://example.com/NGNE,Test outcome for NGNE,
+IMUX,CLINICAL_SUCCESS,2025-11-20,2026-05-13,1.0,,,,,,,,,,,,,0,,,,,,False,https://example.com/IMUX,Test outcome for IMUX,
+TRML,ACQUISITION,2024-01-08,2026-05-13,1.0,,,,,,,,,,,,,0,,,,,,False,https://example.com/TRML,Test outcome for TRML,
+VTYX,ACQUISITION,2023-10-02,2026-05-13,1.0,,,,,,,,,,,,,0,,,,,,False,https://example.com/VTYX,Test outcome for VTYX,

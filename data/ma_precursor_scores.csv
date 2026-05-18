@@ -1,0 +1,21 @@
+ticker,total_score,tier,ma_probability,primary_acquirer,n_collaborations,has_option_clause,deal_types,acquirer_prior_deals_in_ta
+AVIR,18,SPECULATIVE,0.489,Amgen,3,False,Co-development; License,2 prior acquisitions in same TA
+NGNE,106,HIGH_CONVICTION,0.167,Amgen,1,False,Co-development; License,2 prior acquisitions in same TA
+IMUX,53,MODERATE,0.454,Amgen,0,True,Co-development; License,2 prior acquisitions in same TA
+ARCT,87,HIGH_CONVICTION,0.424,Roche,3,True,Co-development; License,2 prior acquisitions in same TA
+REPL,23,SPECULATIVE,0.303,Roche,0,True,Co-development; License,2 prior acquisitions in same TA
+TERN,77,HIGH_CONVICTION,0.126,Roche,3,True,Co-development; License,2 prior acquisitions in same TA
+ACMR,70,MODERATE,0.158,BMS,2,True,Co-development; License,2 prior acquisitions in same TA
+KRTX,83,HIGH_CONVICTION,0.421,Merck,3,True,Co-development; License,2 prior acquisitions in same TA
+RXRX,90,HIGH_CONVICTION,0.198,AstraZeneca,0,False,Co-development; License,2 prior acquisitions in same TA
+BEAM,72,MODERATE,0.187,Merck,3,False,Co-development; License,2 prior acquisitions in same TA
+NTLA,78,HIGH_CONVICTION,0.454,Eli Lilly,3,False,Co-development; License,2 prior acquisitions in same TA
+GRPH,48,LOW,0.23,Amgen,2,False,Co-development; License,2 prior acquisitions in same TA
+VERV,81,HIGH_CONVICTION,0.497,Novartis,1,True,Co-development; License,2 prior acquisitions in same TA
+BLUE,77,HIGH_CONVICTION,0.324,AstraZeneca,3,True,Co-development; License,2 prior acquisitions in same TA
+RARE,77,HIGH_CONVICTION,0.277,Gilead Sciences,0,False,Co-development; License,2 prior acquisitions in same TA
+PRAX,66,MODERATE,0.384,Pfizer,2,False,Co-development; License,2 prior acquisitions in same TA
+CDTX,82,HIGH_CONVICTION,0.231,BMS,2,False,Co-development; License,2 prior acquisitions in same TA
+OCUL,73,MODERATE,0.199,Pfizer,1,False,Co-development; License,2 prior acquisitions in same TA
+SAVA,39,LOW,0.219,BMS,1,False,Co-development; License,2 prior acquisitions in same TA
+ACAD,109,HIGH_CONVICTION,0.293,Amgen,2,True,Co-development; License,2 prior acquisitions in same TA

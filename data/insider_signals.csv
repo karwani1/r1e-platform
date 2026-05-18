@@ -1,0 +1,21 @@
+ticker,tier,final_score,n_purchasers,total_value_usd,roles_buying,zero_sales_since_ipo,has_recent_sales,avg_days_before_cat
+AVIR,NONE,0.0,0,0.0,CFO; Director,False,False,77
+NGNE,MODERATE,254.7,1,145535.0,CFO; Director,False,False,170
+IMUX,STRONG,262.4,1,104491.0,CFO; Director,True,True,58
+ARCT,MODERATE,92.2,8,254095.0,CFO; Director,True,False,58
+REPL,STRONG,81.5,5,323372.0,CFO; Director,True,False,102
+TERN,WEAK,216.7,7,697828.0,CFO; Director,True,False,123
+ACMR,WEAK,275.6,1,153216.0,CFO; Director,True,False,99
+KRTX,MODERATE,108.1,2,102573.0,CFO; Director,False,True,160
+RXRX,WEAK,157.8,8,493326.0,CFO; Director,True,False,161
+BEAM,CONVICTION,391.8,4,647236.0,CMO; CEO,True,False,95
+NTLA,MODERATE,289.6,4,734056.0,CFO; Director,True,True,87
+GRPH,NONE,0.0,0,0.0,CFO; Director,True,False,157
+VERV,STRONG,308.9,5,948409.0,CFO; Director,True,False,65
+BLUE,WEAK,321.8,7,900679.0,CFO; Director,False,False,50
+RARE,NONE,0.0,0,0.0,CFO; Director,False,True,89
+PRAX,MODERATE,388.9,8,421344.0,CFO; Director,True,False,170
+CDTX,NONE,0.0,0,0.0,CFO; Director,True,False,71
+OCUL,NONE,0.0,0,0.0,CFO; Director,True,False,147
+SAVA,NONE,0.0,0,0.0,CFO; Director,True,False,127
+ACAD,STRONG,370.0,7,1179408.0,CFO; Director,False,False,163

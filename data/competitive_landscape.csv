@@ -1,0 +1,21 @@
+ticker,competitive_score,competitive_tier,n_direct_competitors,n_indirect_competitors,has_readout_timing_risk,target_indication,critical_competitor_drug,critical_competitor_days,pos_adjustment
+AVIR,3.58,HIGH_COMPETITION,1,1,False,autoimmune,,0,-0.053
+NGNE,1.71,CRITICAL_RISK,1,5,False,oncology,,0,-0.001
+IMUX,3.7,HIGH_COMPETITION,1,6,False,antiviral,,0,-0.042
+ARCT,7.69,LOW_COMPETITION,3,7,False,autoimmune,,0,-0.062
+REPL,5.76,MODERATE,0,7,False,oncology,,0,-0.04
+TERN,9.35,UNCONTESTED,0,8,False,autoimmune,,0,-0.024
+ACMR,6.84,LOW_COMPETITION,0,0,False,rare disease,,0,-0.08
+KRTX,8.53,UNCONTESTED,3,1,False,rare disease,,0,-0.039
+RXRX,9.05,UNCONTESTED,0,1,False,gene therapy,,0,-0.026
+BEAM,2.73,CRITICAL_RISK,4,8,False,oncology,,0,-0.057
+NTLA,4.66,MODERATE,4,8,False,gene therapy,,0,-0.024
+GRPH,5.7,MODERATE,3,1,False,gene therapy,,0,-0.063
+VERV,2.45,CRITICAL_RISK,4,3,True,autoimmune,AstraZeneca drug,85,-0.036
+BLUE,3.4,HIGH_COMPETITION,3,6,False,antiviral,,0,-0.033
+RARE,2.29,CRITICAL_RISK,5,4,False,neurology,,0,-0.03
+PRAX,2.77,CRITICAL_RISK,0,1,True,neurology,AstraZeneca drug,40,-0.007
+CDTX,2.3,CRITICAL_RISK,1,8,True,autoimmune,AstraZeneca drug,37,-0.047
+OCUL,6.16,MODERATE,2,1,False,oncology,,0,-0.033
+SAVA,8.75,UNCONTESTED,3,0,False,neurology,,0,-0.077
+ACAD,6.48,MODERATE,2,1,False,gene therapy,,0,-0.046

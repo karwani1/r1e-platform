@@ -1,0 +1,6 @@
+ticker,strategy,position_type,entry_date,entry_price,size_pct,dollar_size,shares_or_contracts,current_price,current_pnl_pct,current_pnl_usd,catalyst_date,ta,phase,r1e_composite,stop_loss_pct,take_profit_pct,status
+AVIR,M5_VEGA,equity,2026-03-14,8.46,0.0266,26600.0,3247,8.19,-0.0321,-853.88,2027-04-04,autoimmune,PHASE2,7.51,-0.25,0.5,OPEN
+NGNE,M5_VEGA,straddle,2026-03-09,6.64,0.0488,48800.0,6446,7.57,0.1396,6812.23,2027-04-04,oncology,PHASE3,5.53,-0.25,0.5,OPEN
+IMUX,M5_VEGA,equity,2026-03-19,11.05,0.0296,29600.0,2228,13.28,0.2021,5981.16,2026-10-17,antiviral,PHASE3,8.59,-0.25,0.5,OPEN
+ARCT,M5_VEGA,straddle,2026-03-30,20.84,0.0428,42800.0,2027,21.11,0.0128,545.84,2027-01-08,autoimmune,PHASE2,8.48,-0.25,0.5,OPEN
+REPL,M5_VEGA,equity,2026-04-10,4.37,0.0401,40100.0,9391,4.27,-0.0219,-876.39,2026-11-24,oncology,PHASE2,8.66,-0.25,0.5,OPEN

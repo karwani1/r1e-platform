@@ -1,0 +1,21 @@
+ticker,composite_forensic_score,composite_tier,n_critical_flags,n_high_flags,reconstructed_power,power_flag,amendment_summary,adjusted_pos,pos_adjustment_delta,current_enrollment,n_protocol_versions,primary_endpoints
+AVIR,5.02,SIGNIFICANT_CONCERNS,1,0,0.627,ADEQUATELY_POWERED,No significant amendments,0.298,-0.014,267,3,Overall Survival|Progression-Free Survival
+NGNE,5.47,SIGNIFICANT_CONCERNS,0,3,0.867,CRITICALLY_UNDERPOWERED,No significant amendments,0.576,-0.065,633,1,Overall Survival|Progression-Free Survival
+IMUX,9.27,CLEAN,0,1,0.695,UNDERPOWERED,No significant amendments,0.681,-0.04,140,2,Overall Survival|Progression-Free Survival
+ARCT,4.84,MAJOR_CONCERNS,1,2,0.918,UNDERPOWERED,Enrollment reduced 800→600 (-25%); date slip +270d,0.6,-0.07,649,4,Overall Survival|Progression-Free Survival
+REPL,3.16,MAJOR_CONCERNS,1,1,0.937,CRITICALLY_UNDERPOWERED,Enrollment reduced 800→600 (-25%); date slip +270d,0.432,-0.006,401,1,Overall Survival|Progression-Free Survival
+TERN,2.38,SEVERELY_COMPROMISED,1,1,0.544,CRITICALLY_UNDERPOWERED,Enrollment reduced 800→600 (-25%); date slip +270d,0.732,-0.019,689,1,Overall Survival|Progression-Free Survival
+ACMR,7.06,MINOR_CONCERNS,0,3,0.572,CRITICALLY_UNDERPOWERED,No significant amendments,0.537,-0.059,714,1,Overall Survival|Progression-Free Survival
+KRTX,5.14,SIGNIFICANT_CONCERNS,2,2,0.922,ADEQUATELY_POWERED,No significant amendments,0.285,-0.031,351,4,Overall Survival|Progression-Free Survival
+RXRX,2.98,SEVERELY_COMPROMISED,2,2,0.717,ADEQUATELY_POWERED,Enrollment reduced 800→600 (-25%); date slip +270d,0.651,-0.062,656,1,Overall Survival|Progression-Free Survival
+BEAM,2.55,SEVERELY_COMPROMISED,0,2,0.577,UNDERPOWERED,Enrollment reduced 800→600 (-25%); date slip +270d,0.347,-0.088,458,3,Overall Survival|Progression-Free Survival
+NTLA,3.18,MAJOR_CONCERNS,2,2,0.783,CRITICALLY_UNDERPOWERED,Enrollment reduced 800→600 (-25%); date slip +270d,0.317,-0.067,647,3,Overall Survival|Progression-Free Survival
+GRPH,8.99,CLEAN,0,1,0.634,ADEQUATELY_POWERED,No significant amendments,0.386,-0.016,368,5,Overall Survival|Progression-Free Survival
+VERV,3.58,MAJOR_CONCERNS,1,1,0.816,UNDERPOWERED,Enrollment reduced 800→600 (-25%); date slip +270d,0.373,-0.025,132,1,Overall Survival|Progression-Free Survival
+BLUE,6.76,SIGNIFICANT_CONCERNS,1,0,0.522,ADEQUATELY_POWERED,No significant amendments,0.722,-0.026,532,5,Overall Survival|Progression-Free Survival
+RARE,7.29,MINOR_CONCERNS,2,0,0.568,CRITICALLY_UNDERPOWERED,No significant amendments,0.387,-0.055,458,5,Overall Survival|Progression-Free Survival
+PRAX,6.14,SIGNIFICANT_CONCERNS,1,1,0.538,UNDERPOWERED,No significant amendments,0.301,-0.08,120,3,Overall Survival|Progression-Free Survival
+CDTX,3.58,MAJOR_CONCERNS,0,0,0.672,CRITICALLY_UNDERPOWERED,Enrollment reduced 800→600 (-25%); date slip +270d,0.568,-0.041,715,2,Overall Survival|Progression-Free Survival
+OCUL,8.94,CLEAN,0,1,0.94,ADEQUATELY_POWERED,No significant amendments,0.254,-0.002,420,4,Overall Survival|Progression-Free Survival
+SAVA,8.02,MINOR_CONCERNS,2,1,0.635,CRITICALLY_UNDERPOWERED,No significant amendments,0.579,-0.087,561,2,Overall Survival|Progression-Free Survival
+ACAD,3.5,MAJOR_CONCERNS,1,2,0.651,ADEQUATELY_POWERED,Enrollment reduced 800→600 (-25%); date slip +270d,0.367,-0.066,488,3,Overall Survival|Progression-Free Survival
