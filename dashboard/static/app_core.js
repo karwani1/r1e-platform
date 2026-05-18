@@ -185,7 +185,12 @@ async function renderHome(){
   const safe=async(url,fb)=>{try{return await api(url);}catch(e){return fb;}};
   const sum   =await safe('/api/summary',{});
   const stats =await safe('/api/universe_stats',{});
-  const cal   =await safe('/api/calendar',[]);
+  // Use S.all for catalysts — already loaded, no extra API call needed
+  const cal   = S.all.filter(r=>r.days_to_catalyst!=null).map(r=>({
+    ticker: r.ticker, days: parseInt(r.days_to_catalyst)||0,
+    date: r.catalyst_date||'', type: r.phase||'PHASE3',
+    drug: r.drug_names||'', r1e_pos: r.r1e_pos,
+  })).sort((a,b)=>a.days-b.days);
   const alts  =await safe('/api/gsheet/alerts',[]);
   const hist  =await safe('/api/score_history',{});
   const health=await safe('/api/health',{modules:{}});
