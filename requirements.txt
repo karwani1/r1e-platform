@@ -1,0 +1,8 @@
+flask>=3.0.0
+flask-sock>=0.7.0
+pandas>=2.0.0
+requests>=2.31.0
+gspread>=6.0.0
+google-auth>=2.0.0
+ib-insync>=0.9.86
+gunicorn>=21.0.0

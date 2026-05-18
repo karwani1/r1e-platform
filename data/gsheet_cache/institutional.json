@@ -1,0 +1,1 @@
+{"tab_name": "Institutional", "tab_key": "institutional", "rows": [{"Note": "Connect credentials.json to load live data", "Date": "2026-05-17"}], "columns": ["Note", "Date"], "n_rows": 1, "last_updated": "2026-05-17T19:57:51.269463", "source": "demo", "config": {"sort_col": "Filing Date", "sort_desc": true}}

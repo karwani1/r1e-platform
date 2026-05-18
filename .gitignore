@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/*.csv
+data/*.json
+logs/
+*.log
+config/credentials.json

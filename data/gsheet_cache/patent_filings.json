@@ -1,0 +1,1 @@
+{"tab_name": "Patent Filings", "tab_key": "patent_filings", "rows": [{"Note": "Connect credentials.json to load live data", "Date": "2026-05-17"}], "columns": ["Note", "Date"], "n_rows": 1, "last_updated": "2026-05-17T19:57:51.270188", "source": "demo", "config": {"sort_col": "Date", "sort_desc": true}}

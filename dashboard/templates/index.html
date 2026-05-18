@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R¹E — Biopharma Intelligence</title>
+<link rel="stylesheet" href="/static/app.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+</head>
+<body>
+
+<div id="sb">
+  <div class="sb-brand">
+    <div class="sb-mark">R¹</div>
+    <div><div class="sb-name">R¹E Platform</div><div class="sb-sub">Biopharma Intelligence</div></div>
+  </div>
+  <div class="sb-scroll">
+
+    <div class="sb-gl">Overview</div>
+    <div class="sb-nav">
+      <div class="nb on" data-v="home"><span class="nb-ic">⌂</span>Dashboard</div>
+    </div>
+
+    <div class="sb-gl">Universe</div>
+    <div class="sb-nav">
+      <div class="nb" data-v="screener"><span class="nb-ic">⚡</span>Screener<span class="nb-ct" id="nc-s">0</span></div>
+      <div class="nb" data-v="universe"><span class="nb-ic">🌐</span>All Companies</div>
+      <div class="nb" data-v="watchlist"><span class="nb-ic">★</span>Watchlist<span class="nb-ct" id="nc-w">0</span></div>
+      <div class="nb" data-v="hotlist"><span class="nb-ic">●</span>Hotlist<span class="nb-ct" id="nc-h">0</span></div>
+      <div class="nb" data-v="scoring"><span class="nb-ic">✦</span>Scoring Studio</div>
+      <div class="nb" data-v="compare"><span class="nb-ic">⇄</span>Compare</div>
+      <div class="nb" data-v="saved_filters"><span class="nb-ic">⊟</span>Saved Filters</div>
+    </div>
+
+    <div class="sb-gl">Portfolio</div>
+    <div class="sb-nav">
+      <div class="nb" data-v="portfolio"><span class="nb-ic">◈</span>Portfolio</div>
+      <div class="nb" data-v="add_position"><span class="nb-ic">＋</span>Add Position</div>
+      <div class="nb" data-v="straddles"><span class="nb-ic">⊛</span>Straddle Tracker</div>
+      <div class="nb" data-v="calendar"><span class="nb-ic">◷</span>Calendar</div>
+      <div class="nb" data-v="strategy"><span class="nb-ic">⊙</span>Strategy Desk</div>
+      <div class="nb" data-v="comp_tracker"><span class="nb-ic">⊘</span>Competitor Radar</div>
+    </div>
+
+    <div class="sb-gl">Live Signals</div>
+    <div class="sb-nav">
+      <div class="nb" data-v="alerts"><span class="nb-ic">🔔</span>Alert Feed</div>
+      <div class="nb" data-v="alert_rules"><span class="nb-ic">⊡</span>Alert Rules</div>
+      <div class="nb" data-v="gsheet"><span class="nb-ic">⊞</span>Live Sheets</div>
+      <div class="nb" data-v="intelligence"><span class="nb-ic">◉</span>Intelligence</div>
+      <div class="nb" data-v="news_feed"><span class="nb-ic">📰</span>SEC News</div>
+    </div>
+
+    <div class="sb-gl">Analytics</div>
+    <div class="sb-nav">
+      <div class="nb" data-v="biostat"><span class="nb-ic">⊕</span>Biostatistics</div>
+      <div class="nb" data-v="biostat_calc"><span class="nb-ic">∫</span>Biostat Simulator</div>
+      <div class="nb" data-v="rnpv_calc"><span class="nb-ic">$</span>rNPV Calculator</div>
+      <div class="nb" data-v="maradar"><span class="nb-ic">◎</span>M&amp;A Radar</div>
+      <div class="nb" data-v="calibration"><span class="nb-ic">↗</span>Calibration &amp; BSS</div>
+      <div class="nb" data-v="policy"><span class="nb-ic">⊗</span>Policy Monitor</div>
+      <div class="nb" data-v="faers"><span class="nb-ic">⚕</span>FAERS Safety</div>
+    </div>
+
+    <div class="sb-gl">Intelligence</div>
+    <div class="sb-nav">
+      <div class="nb" data-v="score_history"><span class="nb-ic">∿</span>Score History</div>
+      <div class="nb" data-v="momentum"><span class="nb-ic">↑</span>Momentum</div>
+      <div class="nb" data-v="kol_detail"><span class="nb-ic">👤</span>KOL Browser</div>
+      <div class="nb" data-v="site_geo"><span class="nb-ic">🌍</span>Site Geography</div>
+      <div class="nb" data-v="ic_memo"><span class="nb-ic">📄</span>IC Memos</div>
+      <div class="nb" data-v="notes_search"><span class="nb-ic">🔍</span>Search Notes</div>
+      <div class="nb" data-v="private"><span class="nb-ic">🔒</span>Private Tracker</div>
+    </div>
+
+    <div class="sb-gl">GSheet Views</div>
+    <div class="sb-nav">
+      <div class="nb" data-v="ipo_pipeline"><span class="nb-ic">🚀</span>IPO Pipeline</div>
+      <div class="nb" data-v="hedges"><span class="nb-ic">↔</span>Hedge Candidates</div>
+      <div class="nb" data-v="institutional"><span class="nb-ic">🏦</span>Institutional 13F</div>
+      <div class="nb" data-v="patents"><span class="nb-ic">📋</span>Patent Filings</div>
+    </div>
+
+    <div class="sb-gl">System</div>
+    <div class="sb-nav">
+      <div class="nb" data-v="health"><span class="nb-ic">♥</span>Health Check</div>
+      <div class="nb" data-v="ibkr"><span class="nb-ic">📡</span>IBKR Status</div>
+      <div class="nb" data-v="email_config"><span class="nb-ic">✉</span>Email Config</div>
+      <div class="nb" data-v="backup"><span class="nb-ic">💾</span>Backup</div>
+      <div class="nb" data-v="runner"><span class="nb-ic">▶</span>Run Modules</div>
+      <div class="nb" data-v="shortcuts"><span class="nb-ic">⌨</span>Shortcuts</div>
+      <div class="nb" data-v="settings"><span class="nb-ic">⚙</span>Settings</div>
+    </div>
+
+  </div>
+  <div class="sb-foot">
+    <div class="conn"><div class="cdot demo" id="cdot"></div><span id="clbl">Loading…</span></div>
+    <div class="sb-time" id="clock"></div>
+  </div>
+</div>
+
+<div id="main" style="display:flex;flex-direction:column;flex:1;min-width:0;overflow:hidden">
+
+  <div id="topbar">
+    <button id="mob-menu" onclick="document.getElementById('sb').classList.toggle('open')">☰</button>
+    <div id="vt">Dashboard</div>
+    <div class="tbdiv"></div>
+    <div id="stats-bar" style="flex:1;min-width:0;overflow:hidden;white-space:nowrap">—</div>
+    <div id="tba" style="display:flex;gap:6px;align-items:center;flex-shrink:0">
+      <div id="pipe-status-dot" class="pipe-ind idle" title="Pipeline" style="margin-right:3px"></div>
+      <button id="theme-btn" onclick="toggleTheme()" title="Dark mode">🌙</button>
+      <button class="btn btn-ghost btn-sm" onclick="refresh()" title="Refresh (r)">↻ Refresh</button>
+    </div>
+  </div>
+
+  <div id="view" style="flex:1;overflow-y:auto;overflow-x:hidden;padding:20px;background:var(--bg)">
+    <div class="ld"><span class="spin"></span>Loading R¹E Platform…</div>
+  </div>
+
+  <div id="bottom-bar">
+    <span class="bbs"><strong id="bb-uni">—</strong> names</span>
+    <span class="bbs">·</span>
+    <span class="bbs">BSS <strong id="bb-bss">—</strong></span>
+    <span class="bbs">·</span>
+    <span class="bbs">Heat <strong id="bb-heat">—</strong></span>
+    <span class="bbs">·</span>
+    <span id="bb-pipeline" style="color:var(--t3)">Pipeline idle</span>
+    <span style="margin-left:auto;display:flex;gap:5px;align-items:center">
+      <button class="btn btn-xs btn-ghost" onclick="runM(1)" title="Run Universe builder">M1</button>
+      <button class="btn btn-xs btn-ghost" onclick="runM(3)" title="Run Scorer">M3</button>
+      <button class="btn btn-xs" style="background:var(--acl);border-color:var(--ac);color:var(--ac)" onclick="startPipeline()">▶ Pipeline</button>
+      <button id="term-toggle" onclick="toggleTerminal()">&gt;_ Terminal</button>
+    </span>
+  </div>
+
+  <div id="term-panel">
+    <div id="term-toolbar">
+      <span style="font-family:var(--mono);font-size:11px;color:var(--ac2);font-weight:600;white-space:nowrap;margin-right:8px">R¹E Terminal</span>
+      <div style="display:flex;gap:5px;overflow-x:auto;flex:1">
+        <button class="qcmd" onclick="termRun('python3.11 run_scanner.py --module 1')">M1 Universe</button>
+        <button class="qcmd" onclick="termRun('python3.11 run_scanner.py --module 3')">M3 Score</button>
+        <button class="qcmd" onclick="termRun('python3.11 run_scanner.py --module 9')">M9 M&A</button>
+        <button class="qcmd" onclick="termRun('python3.11 run_scanner.py --module 10')">M10 Insider</button>
+        <button class="qcmd" onclick="termRun('python3.11 run_scanner.py --module 11')">M11 Forensics</button>
+        <button class="qcmd" onclick="termRun('python3.11 run_scanner.py --module 14')">M14 PDUFA</button>
+        <button class="qcmd" onclick="termRun('python3.11 run_scanner.py --module 17')">M17 Sim</button>
+        <button class="qcmd" onclick="termRun('python3.11 run_scanner.py --module 21')">M21 KOL</button>
+        <button class="qcmd" onclick="termRun('python3.11 run_scanner.py --module 22')">M22 Sites</button>
+        <button class="qcmd" style="color:var(--ac2);border-color:rgba(99,102,241,.3)" onclick="termRun('for m in 1 3 9 10 11 13 14 15 17 18 19 20 21 22; do python3.11 run_scanner.py --module $m; done')">▶▶ All</button>
+        <button class="qcmd" onclick="termRun('python3.11 run_scanner.py --module 7 --log')">Log outcome</button>
+        <button class="qcmd" onclick="termRun('ls -lh data/*.csv')">ls data</button>
+        <button class="qcmd" onclick="termRun('tail -f logs/cron.log 2>/dev/null||echo no log')">tail log</button>
+      </div>
+      <div style="display:flex;gap:5px;flex-shrink:0;margin-left:8px">
+        <button class="btn btn-xs btn-ghost" style="color:#9898b8" onclick="if(_term)_term.clear()">Clear</button>
+        <button class="btn btn-xs btn-ghost" style="color:var(--r)" onclick="if(_ws&&_ws.readyState===1)_ws.send('\x03')">Ctrl+C</button>
+      </div>
+    </div>
+    <div id="terminal-container"></div>
+  </div>
+
+</div>
+
+<script src="/static/app_core.js"></script>
+<script src="/static/app_views.js"></script>
+<script src="/static/app_company.js"></script>
+<script src="/static/app_advanced.js"></script>
+<script src="/static/app_final.js"></script>
+<script src="/static/app_terminal.js"></script>
+<script>
+// Init all
+document.querySelectorAll('.nb').forEach(el=>{
+  el.onclick=()=>{
+    document.querySelectorAll('.nb').forEach(x=>x.classList.remove('on'));
+    el.classList.add('on');S.view=el.dataset.v;
+    $('vt').textContent=(typeof NAV_TITLES!=='undefined'&&NAV_TITLES[S.view])||S.view;
+    document.getElementById('sb').classList.remove('open');
+    if(typeof _kbIdx!=='undefined')_kbIdx=-1;
+    // If S.all not loaded yet, load first
+    if(S.all.length===0&&S.view!=='home'){
+      $('view').innerHTML='<div class="ld"><span class="spin"></span>Loading…</div>';
+      refresh().then(()=>render());
+    } else {
+      render();
+    }
+  };
+});
+
+// Init: load data first, THEN render
+async function init(){
+  $('view').innerHTML='<div class="ld"><span class="spin"></span>Loading platform data…</div>';
+  await refresh();  // loads S.all before anything renders
+  render();         // now render with real data
+  setInterval(refresh,60000);
+  setInterval(loadUniverseStats,300000);
+  setInterval(updateBottomBar,30000);
+  setInterval(pollPipeline,5000);
+  updateBottomBar();
+  loadSavedFilters();
+  initTheme();
+}
+init();
+</script>
+</body>
+</html>

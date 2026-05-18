@@ -1,0 +1,1 @@
+{"tab_name": "Preipo", "tab_key": "preipo", "rows": [{"Note": "Connect credentials.json to load live data", "Date": "2026-05-17"}], "columns": ["Note", "Date"], "n_rows": 1, "last_updated": "2026-05-17T19:57:51.270358", "source": "demo", "config": {"sort_col": "Date", "sort_desc": true}}

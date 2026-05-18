@@ -1,0 +1,7 @@
+{
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender_email": "khaled.arwani@gmail.com",
+    "sender_password": "hdlwlnnevjubicpu",
+    "recipients": ["khaled.arwani@gmail.com"]
+}
